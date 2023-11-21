@@ -13,6 +13,6 @@ Licensee:
 The license you hold for this item is valid all time.
 
 For any queries related to this document or license please contact
-Mandleaf support via https://mandleaf.com/en/contact-us
+Mateusz Podeszwa support via [GitHub]
 
 ==== THIS IS NOT A TAX RECEIPT OR INVOICE ====
