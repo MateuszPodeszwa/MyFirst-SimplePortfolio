@@ -1,0 +1,215 @@
+@charset "UTF-8";
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Text Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.content .h1 {font-size: 24px; font-weight: 600 !important;}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Main Content Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.content-main span.subtittle {color:#B5B5B5;}
+.free-space-1 {
+	margin-bottom: 0px;
+	padding-bottom: 3px;
+	padding-top: 30px;
+}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	POST Nav Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.navigation-posts {
+	background-color: #202020;
+	margin-top: 0px;
+	align-content: center;
+	align-items: center;
+	text-align: center;
+	padding: 15px 30px 15px 0px;
+	position: sticky;
+	overflow: hidden;
+	top: 0px; float:none;
+}
+.navigation-posts a,ul,li {margin-top: 0px; display: inline;}
+.navigation-posts a {
+	font-weight: bolder;
+	color: white;
+	text-decoration: none;
+	margin-left: 15px;
+	margin-right: 15px;
+	transition: 0.4s;
+	font-size: 18px;
+}
+.navigation-posts a:hover {
+	color: steelblue!important;
+	transition: 0.4s;
+}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Two Columns Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.content-posts .posts-layout-right {
+	float: left;
+	width: 70%;
+}
+.content-posts .posts-layout-left {
+	float: right;
+	width: 30%;
+}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	POST BG Styles
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.posts-content-bacground {
+	background-color: white;
+	padding: 20px;
+	margin: 15px 25px 25px 25px;
+	text-align: justify;
+	border-radius: 5px;
+}
+/*Text*/
+.posts-content-bacground p {color: black; padding: 0px 0px;}
+.content-posts {width: 100%; display: flex;}
+.posts-content-bacground-nav {background-color: #131313; padding: 20px 15px; margin: 15px 25px 25px 25px; text-align: justify; border-radius: 5px; display: flex;}
+.posts-content-bacground-nav li {list-style-type: none; text-align: left !important;}
+.archive-sidenav-location {text-align: center;}
+.posts-content-bacground-nav li a:active {color: whitesmoke;}
+.posts-content-bacground-nav li a.selected {color: whitesmoke;}
+.posts-content-bacground-nav p span  {text-transform: uppercase;}
+.posts-content-bacground-nav li a {
+	white-space: normal;
+	word-break: break-word;
+}
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Advert Settings Menaged in layout_design.css
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= */
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Stuff on the Right Side
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.avatar-posts {padding: 4px 0px 0px 0px; width: 100px; margin: 0px auto; height: auto; border-radius: 15px; float: left;}
+.posts-layout-right-2 {float: right; width: 50%; display: flex; justify-content: right; align-items: center;}
+.posts-layout-right-2 p {text-align: right;}
+.posts-layout-left-2 {width: 50%; display: flex; justify-content: left; align-items: left;}
+.posts-layout-med-2 {width: 100%;}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+	Responsiveness
+	Some of them are not working in
+	layout_design.css thus I
+	pasted @media here, IDK why
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+@media screen and (min-width: 2560px) {
+	.content-posts .posts-layout-right {
+		width: 70%; margin: 0px 0px 0 20%;
+	}
+	.content-posts .posts-layout-left {
+		width: 30%; margin: 0px 20% 0 0px;
+	}
+}
+@media screen and (max-width: 2560px) {
+	.content-posts .posts-layout-right {
+		width: 70%; margin: 0px 0px 0 450px;
+	}
+	.content-posts .posts-layout-left {
+		width: 30%; margin: 0px 450px 0 0px;
+	}
+}
+@media screen and (max-width: 2150px) {
+	.content-posts .posts-layout-right {
+		width: 70%; margin: 0px 0px 0 250px;
+	}
+	.content-posts .posts-layout-left {
+		width: 30%; margin: 0px 250px 0 0px;
+	}
+}
+@media screen and (max-width: 1920px) {
+	.content-posts .posts-layout-right {
+		width: 70%; margin: 0px 0px 0 150px;
+	}
+	.content-posts .posts-layout-left {
+		width: 30%; margin: 0px 150px 0 0px;
+	}
+}
+@media screen and (max-width: 1625px) {
+	.content-posts .posts-layout-right {
+		width: 60%; margin: 0px 0px 0 100px;
+	}
+	.content-posts .posts-layout-left {
+		width: 40%; margin: 0px 100px 0 0px;
+	}
+}
+@media screen and (max-width: 1200px) {
+	.content-posts .posts-layout-right {
+		width: 60%; margin: 0px 0px 0 50px;
+	}
+	.content-posts .posts-layout-left {
+		width: 40%; margin: 0px 50px 0 0px;
+	}
+}
+@media screen and (max-width: 1100px) {
+	.content-posts .posts-layout-right {
+		width: 60%; margin: 0px 0px 0 20px;
+	}
+	.content-posts .posts-layout-left {
+		width: 40%; margin: 0px 20px 0 0px;
+	}
+}
+@media screen and (max-width: 1050px) {
+	.content-posts .posts-layout-right {
+		width: 100%; margin: 0px 0px; float: left;
+	}
+	.content-posts .posts-layout-left {
+		width: 100%; margin: 0px 0px; float: left;
+	}
+	.content-posts {
+		display: inline;
+	}
+}
+@media screen and (max-width: 768px) {
+	.navigation-posts a,ul,li {
+		display: block;
+		margin-top: 15px;
+		margin-bottom: 15px;
+	}
+	.navigation-posts {
+		padding: 15px 30px 15px 0px;
+		position: relative;
+		top: 0px;
+	}
+	.advert-home-sm-posts {display: none;}
+	.advert-home-sm-posts-div {display: none;}
+}
+@media screen and (max-width: 315px) {.avatar-posts {display: none;} .posts-layout-right-2 {width: 100%; text-align: center!important;} .posts-layout-left-2{width: 0%;}}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	This Should not be Changed
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.fix {
+	position: relative;
+	bottom: 0;
+	margin-top: 20em;
+}
+/*Download Button Style in POST*/
+.button {
+	padding: 20px 0px 20px 0px;
+ 	border: none;
+  	color: black;
+ 	cursor: pointer;
+	vertical-align: middle;
+	transition: 0.4s;
+}
+.float-right {
+	text-align: center;
+}
+
+

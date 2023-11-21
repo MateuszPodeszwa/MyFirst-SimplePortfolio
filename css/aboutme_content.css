@@ -1,0 +1,43 @@
+@charset "UTF-8";
+/* CSS Document About Me Content */
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+	This CSS contains all information
+	about the about me layout and other
+	information about styles.
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= */
+
+.content .h1 {font-size: 24px; font-weight: 600 !important;} /*Font Settings*/
+
+.content .h1 {font-size: 24px; font-weight: 600 !important;}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Main Content Style
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= */
+
+.content-main .content-main-img-avatar-about-me {
+	margin-top: 20px;
+	width: 300px;
+	height: 300px;
+	border: white #1F1F1F;
+	border-style: solid;
+	border-radius: 5px;
+}
+.free-space-1 {
+	margin-bottom: 25px;
+	margin-top: 55px;
+}
+.sub-tittle {
+	color: gray;
+	text-decoration: inherit;
+}
+.content-main-img-avatar {
+	margin-top: 20px;
+	width: 300px;
+	height: 300px;
+	border: white #1F1F1F;
+	border-style: solid;
+	border-radius: 5px;
+}

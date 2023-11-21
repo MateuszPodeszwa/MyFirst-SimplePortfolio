@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+	This CSS contains all information
+	about home page layout and other
+	information about styles.
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= */
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Text Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.content .h1 {font-size: 24px; font-weight: 600 !important;}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Main Content Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.content-main .content-main-img-avatar {
+	margin: 20px 20px 0 20px;
+	width: 200px;
+	height: 200px;
+	border: solid 0.125rem dimgray;
+	border-radius: 5px;
+	transition: 0.0155s;
+}
+
+.content-main .content-main-img-avatar:hover {
+	border: double 0.625rem #282828;
+	transition: 0.0825s;
+	cursor: pointer;
+}
+
+.free-space-1 {
+	margin-bottom: 25px;
+	margin-top: 55px;
+}
+.sub-tittle {
+	color: rgb(128, 128, 128);
+	text-decoration: inherit;
+}
+
+/* -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+	Grid Settings
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=*/
+
+.grid-l {
+	width: 100% !important;
+	text-align: center;
+}
+.grid-l-li, .grid-l-ul {
+	display: grid; 
+	padding: 0 10px 0 10px;
+	grid-row-gap: 20px;
+	grid-column-gap: 0px;
+	grid-template-columns: auto auto auto auto;
+	justify-content: center;
+	grid-template-rows: auto;
+	color: white;
+}
+.grid-l span {
+	background-color: rgb(128, 128, 128);
+	padding: 50% 50px 50% 50px; /*Set items in horizontal center with margins*/
+    display: flex; align-content: center; align-items: center; /*Making text in vertical center*/
+	max-width: 250.7px;
+	min-width: 250.7px;
+	max-height: 250.7px;
+	min-height: 250.7px;
+	text-align: center;
+	transition: 0.5s;
+	cursor: pointer;
+}
+.grid-l span:hover {
+	background-color: #ADADAD;
+	transition: 1s;
+	box-shadow: 3px 4px 20px 4px #0E0E0E;
+}
+.grid-l-li a {
+	color: white;
+	font-weight: normal;
+	cursor: pointer;
+}
+
+/*
+Old Code Not Working
+.grid-l-2 {
+	width: 100% !important;
+	text-align: center;
+	margin-top: 220px;
+}
+.grid-l-2 ul,li {display: inline; padding: 0 10px 0 10px;}
+.grid-l-2 span {
+	background-color: red;
+	padding: 100px;
+}
+*
