@@ -8,20 +8,19 @@
         "homepage": [
             {
                 "url": "xxx",
-                "title": "Home Page",
-                "homepage": "index.php",
+                "title": "Contact Us",
+                "homepage": "contact-us.php",
                 "meta": {
                     "author": "Author 3",
                     "description": "Description for Website 3",
-                    "keywords": {
-                        "0": "keyword5",
-                        "1": "keyword65",
-                        "1699735339073": "Nope"
-                    }
+                    "keywords": [
+                        "keyword5",
+                        "keyword6"
+                    ]
                 },
                 "content": {
-                    "descriptionTitle": "About Me !!!",
-                    "DescriptionText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam nec risus et libero ornare varius.                    Morbi quis malesuada ex, quis molestie ipsum. Nunc euismod urna at sapien faucibus, a rhoncus diam                    semper. Integer at lorem sit amet neque suscipit laoreet. Aenean eget rhoncus ante, ac aliquet nibh.                    Sed ut ultrices lacus. In tincidunt laoreet tempor.                    <br><br>                    Maecenas lectus massa, cursus quis felis vel, placerat ullamcorper metus. Curabitur gravida lectus                    neque,  id accumsan neque vulputate vitae. Cras condimentum lacus at lacinia pharetra.  Phasellus                    cursus quam justo. Aliquam id risus consectetur, tempus nisl sed, faucibus nibh. Nunc vehicula vel                    purus eu ornare. Aliquam erat volutpat. Aenean bibendum suscipit vulputate. Vivamus feugiat mollis                    sapien, eleifend posuere nisi pharetra eu. In tincidunt turpis sed leo convallis, eu finibus velit                    euismod. Nullam in nisi leo. Nulla ac suscipit mi. Sed at nunc ultricies, efficitur tortor sed, ali                    quam ex. Fusce ligula metus, eleifend nec interdum hendrerit, hendrerit scelerisque sem. Morbi id e                    lementum mi. Etiam purus urna, egestas quis dapibus rutrum, mollis sit amet felis.                    <img class="
+                    "descriptionTitle": "Let's stay in touch!",
+                    "DescriptionText": "By sending this form, I confirm that I have understood and accepted the website <a href=\"#\">privacy policy<\/a>"
                 }
             }
         ],
