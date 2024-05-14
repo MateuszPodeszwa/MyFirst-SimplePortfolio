@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Files</title>
+    <script>
+        async function listFiles() {
+            const directoryHandle = await window.showDirectoryPicker();
+            const fileNames = [];
+            for await (const entry of directoryHandle.values()) {
+                fileNames.push(entry.name);
+            }
+            console.log(fileNames);
+            // Do something with the list of file names
+        }
+    </script>
+</head>
+<body>
+<button onclick="listFiles()">List Files</button>
+</body>
+</html>

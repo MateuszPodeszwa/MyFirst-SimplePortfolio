@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rectangle Color Selector</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --rectangle-color: red;
+        }
+
+        .rectangle {
+            width: 200px;
+            height: 100px;
+            background-color: var(--rectangle-color);
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="rectangle"></div>
+<label for="colorSelector">Choose a color:</label>
+<select id="colorSelector" onchange="changeColor()">
+    <option value="black">Black</option>
+    <option value="yellow">Yellow</option>
+    <option value="red">Red</option>
+    <option value="green">Green</option>
+    <option value="white">White</option>
+</select>
+<p id="colorDisplay"></p>
+
+<script>
+    function changeColor() {
+        const colorSelector = document.getElementById('colorSelector');
+        const selectedColor = colorSelector.value;
+
+        document.documentElement.style.setProperty('--rectangle-color', selectedColor);
+    }
+    // Function to update the text displaying the current color
+    function updateColorDisplay() {
+        // Get the color value of the --rectangle-color variable
+        const rectangleColor = getComputedStyle(document.documentElement).getPropertyValue('--rectangle-color');
+
+        // Display the color value on the screen
+        document.getElementById('colorDisplay').textContent = `Current Rectangle Color: ${rectangleColor}`;
+    }
+
+    // Initial update of the color display
+    updateColorDisplay();
+
+    // Add event listener to the color picker to update the display when the color changes
+    document.getElementById('colorSelector').addEventListener('change', updateColorDisplay);
+
+
+</script>
+</body>
+</html>

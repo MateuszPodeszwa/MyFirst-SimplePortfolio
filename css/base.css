@@ -1,0 +1,47 @@
+@import url(//fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800);
+
+* {
+    overflow-anchor: none;
+    box-sizing: border-box;
+    font-family: var(--font-family-primary), serif;
+}
+
+body {
+    overflow-x: hidden !important;
+    background: var(--background-primary-color);
+}
+
+.web-content section /* Defines MAX width of all content */ {
+    max-width: var(--page-max-width); /* You can set it as a 100% */
+    margin: var(--sections-spacing) 0; /* Set each section space in-between */
+    padding: 0 0; /* Additional padding, in the case you want highlight section */
+    background-color: var(--sections-color);
+}
+
+p, a {
+    font-size: var(--font-paragraph-size);
+}
+
+h1 {
+    font-size: var(--font-h1-size);
+}
+
+h2 {
+    font-size: var(--font-h2-size);
+}
+
+h3 {
+    font-size: var(--font-h3-size);
+}
+
+h4 {
+    font-size: var(--font-h4-size);
+}
+
+h5 {
+    font-size: var(--font-h5-size);
+}
+
+h6 {
+    font-size: var(--font-h6-size);
+}

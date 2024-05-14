@@ -1,0 +1,98 @@
+/* MY PORTFOLIO */
+
+:root.my-portfolio {
+    --col-bg-primary: white;
+    --col-header-bg: rgb(35, 35, 35);
+    --page-side-margin: 20vw;
+    --color-text: black, var(--text-contrast-color);
+    --col-circle-frame-bg: rgb(35, 35, 35);
+}
+
+body {
+    background-color: var(--col-bg-primary);
+}
+
+#welcome-heading {
+
+    svg {
+        fill: var(--col-bg-primary) !important;
+        background-color: var(--col-bg-primary) !important;
+    }
+
+    .wave-banner {
+        display: block;
+        position: relative;
+        height: 40vh;
+        width: 100%;
+        background: var(--col-header-bg);
+        transform: scale(1, 1);
+        padding: 0;
+        margin: 0;
+
+        p /* Banner text */ {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+    }
+
+    .circle-frame {
+        position: relative;
+        bottom: -90%; /* Adjust this value to position the circle frame */
+        left: 50%; /* Center horizontally */
+        transform: translateX(-50%);
+        width: 300px; /* Adjust the width of the circle frame */
+        height: 300px; /* Adjust the height of the circle frame */
+        aspect-ratio: 1/1;
+        background-color: var(--col-circle-frame-bg); /* Change this to a slightly darker color */
+        border-radius: 50%;
+        overflow: inherit;
+        box-shadow: 0 0 0 25px var(--col-bg-primary); /* Add shadow for 3D effect */
+    }
+
+    .circle-frame img {
+        width: 100%;
+        height: auto;
+        position: absolute;
+        background-position: center;
+        bottom: 70px;
+        scale: 150%;
+        overflow: hidden;
+    }
+
+    .iv /* It makes the image on bottom to don't overflow */ {
+        width: 276px;
+        height: 600px;
+        border-radius: 50%;
+        background-image: conic-gradient(from -90deg, transparent 50%, var(--col-bg-primary) 50%);
+        mask-image: radial-gradient(circle at center, transparent 46%, black 0%);
+        position: absolute;
+        bottom: -148px; /* Adjust this value to position the circle frame */
+        left: 50%; /* Center horizontally */
+        z-index: 10;
+        transform: translateX(-50%);
+
+    }
+}
+
+#meet-me {
+    --page-side-margin: 30vw;
+    /* Need to set this as it produces issue with section above */
+    z-index: 15;
+    position: relative;
+    color: var(--color-text);
+    min-height: 100vh;
+    max-height: 100vh;
+    padding: 50px var(--page-side-margin) 50px var(--page-side-margin);
+    text-align: center;
+    margin-top: -100px;
+
+    h1 {
+        font-weight: bold;
+    }
+}
