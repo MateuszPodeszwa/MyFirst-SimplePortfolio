@@ -4,7 +4,7 @@
     --col-bg-primary: white;
     --col-header-bg: rgb(35, 35, 35);
     --page-side-margin: 20vw;
-    --color-text: black, var(--text-contrast-color);
+    --color-text: var(--text-contrast-color);
     --col-circle-frame-bg: rgb(35, 35, 35);
 }
 
@@ -12,87 +12,221 @@ body {
     background-color: var(--col-bg-primary);
 }
 
-#welcome-heading {
+section#welcome-heading {
+    width: 100vw;
+    height: calc(100vh - (var(--top-navbar-height) + var(--bottom-navbar-height-colapsed)));
+    overflow: hidden;
+    isolation: isolate;
+    position: relative;
 
-    svg {
-        fill: var(--col-bg-primary) !important;
-        background-color: var(--col-bg-primary) !important;
-    }
+    #menu {
+        height: inherit; width: inherit;
+        top: 0;
+        align-items: center;
+        display: flex;
+        position: absolute;
+        overflow: hidden;
 
-    .wave-banner {
-        display: block;
-        position: relative;
-        height: 40vh;
-        width: 100%;
-        background: var(--col-header-bg);
-        transform: scale(1, 1);
-        padding: 0;
-        margin: 0;
+        #menu-items {
+            margin-left: clamp(1rem, 10vw, 24rem);
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
 
-        p /* Banner text */ {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            color: white;
-            font-size: 4rem;
-            font-weight: bold;
+            @media (height < 400px) {
+                flex-direction: row;
+                flex-wrap: wrap;
+                flex-grow: 1;
+                gap: 20px;
+            }
+
+            .menu-item {
+                color: white;
+                cursor: pointer;
+                font-size: clamp(1rem, 6vw, 6vh);
+                padding: clamp(0.25rem, 0.5vw, 2vh) 0rem;
+                text-decoration: none;
+                transition: opacity 400ms ease;
+            }
+
+            &:hover ~ #menu-background-pattern {
+                background-size: 11vmin 11vmin;
+                opacity: 0.5;
+            }
+
+            &:hover ~ #menu-background-image {
+                background-size: 100vmax;
+                opacity: 0.1;
+            }
+
+            &:hover > .menu-item {
+                opacity: 0.3;
+            }
+
+            &:hover > .menu-item:hover {
+                opacity: 1;
+            }
         }
 
+        &[data-active-index="0"] > #menu-background-pattern {
+            background-position: 0% -25%;
+        }
+
+        &[data-active-index="1"] > #menu-background-pattern {
+            background-position: 0% -50%;
+        }
+
+        &[data-active-index="2"] > #menu-background-pattern {
+            background-position: 0% -75%;
+        }
+
+        &[data-active-index="3"] > #menu-background-pattern {
+            background-position: 0% -100%;
+        }
+
+        &[data-active-index="0"] > #menu-background-image {
+             background-position: center 45%;
+        }
+
+        &[data-active-index="1"] > #menu-background-image {
+            background-position: center 50%;
+        }
+
+        &[data-active-index="2"] > #menu-background-image {
+            background-position: center 55%;
+        }
+
+        &[data-active-index="3"] > #menu-background-image {
+            background-position: center 60%;
+        }
     }
 
-    .circle-frame {
-        position: relative;
-        bottom: -90%; /* Adjust this value to position the circle frame */
-        left: 50%; /* Center horizontally */
-        transform: translateX(-50%);
-        width: 300px; /* Adjust the width of the circle frame */
-        height: 300px; /* Adjust the height of the circle frame */
-        aspect-ratio: 1/1;
-        background-color: var(--col-circle-frame-bg); /* Change this to a slightly darker color */
-        border-radius: 50%;
-        overflow: inherit;
-        box-shadow: 0 0 0 25px var(--col-bg-primary); /* Add shadow for 3D effect */
+    #menu-background-pattern {
+        background-image: radial-gradient(
+                rgba(255, 255, 255, 0.1) 9%,
+                transparent 10%
+        );
+        background-position: 0% 0%;
+        background-size: 12vmin 12vmin;
+        height: 100vh;
+        left: 0px;
+        position: absolute;
+        top: 0px;
+        transition: opacity 800ms ease, background-size 800ms ease,
+        background-position 800ms ease;
+        width: 100vw;
+        z-index: 1;
     }
 
-    .circle-frame img {
+    #menu-background-image {
+        background-image: url("https://images.unsplash.com/photo-1502239608882-93b729c6af43?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        background-position: center 40%;
+        background-size: 110vmax;
+        height: 100%;
+        left: 0px;
+        opacity: 0.15;
+        position: absolute;
+        top: 0px;
+        transition: opacity 800ms ease, background-size 800ms ease,
+        background-position 800ms ease;
         width: 100%;
-        height: auto;
-        position: absolute;
-        background-position: center;
-        bottom: 70px;
-        scale: 150%;
-        overflow: hidden;
-    }
-
-    .iv /* It makes the image on bottom to don't overflow */ {
-        width: 276px;
-        height: 600px;
-        border-radius: 50%;
-        background-image: conic-gradient(from -90deg, transparent 50%, var(--col-bg-primary) 50%);
-        mask-image: radial-gradient(circle at center, transparent 46%, black 0%);
-        position: absolute;
-        bottom: -148px; /* Adjust this value to position the circle frame */
-        left: 50%; /* Center horizontally */
-        z-index: 10;
-        transform: translateX(-50%);
-
+        z-index: 0;
     }
 }
 
-#meet-me {
-    --page-side-margin: 30vw;
-    /* Need to set this as it produces issue with section above */
-    z-index: 15;
+section#additional-information {
+    width: 100vw;
+    min-height: 200px;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--background-contrast-color);
     position: relative;
     color: var(--color-text);
-    min-height: 100vh;
-    max-height: 100vh;
-    padding: 50px var(--page-side-margin) 50px var(--page-side-margin);
-    text-align: center;
-    margin-top: -100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
 
-    h1 {
-        font-weight: bold;
+    h2, h1 {font-weight: bold; text-transform: uppercase}
+
+    span.grid {
+        max-width: 1000px;
+        width: inherit;
+        margin: 20px 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        text-align: left;
+
+        @media (width < 1100px) {
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        @media (width < 280px) {
+            gap: 60px;
+        }
+
+        div.column {
+            justify-self: center;
+            border-radius: 6px;
+            /*background: #131313;*/
+            padding: 35px;
+            h3 { margin-bottom: 15px; }
+            p { line-height: 10px; }
+
+            @media (width < 280px) {
+                margin: 0;
+                padding: 0;
+            }
+        }
     }
+}
+
+
+#meet-me {
+    /* Section Styles */
+    margin-top: 200px;
+    background: #23c5ff;
+    width: 100vw;
+    height: 50vh;
+    position: relative;
+    color: honeydew;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    --page-side-margin: 30vw;
+    padding: 100px var(--page-side-margin) 100px var(--page-side-margin);
+    text-align: center;
+
+    &::after {
+        content: '';
+        background: #80d9ff;
+        position: absolute;
+        z-index: -10;
+        bottom: 50%;
+        left: 0;
+        width: 100%;
+        height: calc(100% + 65px);
+        transform: translateY(50%) skewY(0deg);
+    }
+    &::before {
+        content: '';
+        position: absolute;
+        background: #ceecff;
+        z-index: -15;
+        bottom: 50%;
+        left: 0;
+        width: 100%;
+        height: calc(100% + 140px);
+        transform: translateY(50%) skewY(0deg);
+    }
+    h1 { font-weight: bold; }
+    h1, h2 h3, h4, h5, h6, p, a { z-index: 0; }
+    p { text-align: justify; }
 }
