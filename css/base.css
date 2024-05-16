@@ -16,6 +16,48 @@ body {
     margin: var(--sections-spacing) 0; /* Set each section space in-between */
     padding: 0 0; /* Additional padding, in the case you want highlight section */
     background-color: var(--sections-color);
+
+    /* I know this is terrible, but you gotta beleive me, this was the only way, I tried everything! */
+
+    @media (width < 1400px){
+        width: 1000px; /* You can set it as a 100% */
+    }
+
+    @media (width < 1000px){
+        width: 750px; /* You can set it as a 100% */
+    }
+
+    @media (width < 800px){
+        width: 550px; /* You can set it as a 100% */
+    }
+
+    @media (width < 600px){
+        width: 500px; /* You can set it as a 100% */
+    }
+
+    @media (width < 550px){
+        width: 400px; /* You can set it as a 100% */
+    }
+
+    @media (width < 420px){
+        width: 350px; /* You can set it as a 100% */
+    }
+
+    @media (width < 360px){
+        width: 300px; /* You can set it as a 100% */
+    }
+
+    @media (width < 300px){
+        width: 280px; /* You can set it as a 100% */
+    }
+
+    @media (width < 270px){
+        width: 240px; /* You can set it as a 100% */
+    }
+
+    @media (width < 270px){
+        width: auto; /* You can set it as a 100% */
+    }
 }
 
 p, a {
