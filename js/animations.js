@@ -9,8 +9,11 @@ document.addEventListener("DOMContentLoaded", function() {
     const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target); // Optional: Unobserve after animation
+                // Add delay of 0.5 seconds before triggering the animation
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Optional: Unobserve after animation
+                }, 450); // 500 milliseconds = 0.5 seconds
             }
         });
     }, observerOptions);
