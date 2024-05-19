@@ -74,15 +74,15 @@ section#welcome-heading {
         }
 
         &[data-active-index="1"] > #menu-background-pattern {
-            background-position: 0% -150%;
+            background-position: 0% -50%;
         }
 
         &[data-active-index="2"] > #menu-background-pattern {
-            background-position: 0% -220%;
+            background-position: 0% -75%;
         }
 
         &[data-active-index="3"] > #menu-background-pattern {
-            background-position: 0% -1100%;
+            background-position: 0% -100%;
         }
 
         &[data-active-index="0"] > #menu-background-image {
@@ -90,15 +90,15 @@ section#welcome-heading {
         }
 
         &[data-active-index="1"] > #menu-background-image {
-            background-position: center 50%;
+            background-position: center 40%;
         }
 
         &[data-active-index="2"] > #menu-background-image {
-            background-position: center 70%;
+            background-position: center 60%;
         }
 
         &[data-active-index="3"] > #menu-background-image {
-            background-position: center 100%;
+            background-position: center 80%;
         }
     }
 
