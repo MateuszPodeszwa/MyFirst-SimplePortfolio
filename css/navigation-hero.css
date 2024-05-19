@@ -51,7 +51,7 @@
 
     .image-right /* The image on right */ {
         height: auto; /* Make it fill the container */
-        width: clamp(50vh, 26%, 100%);
+        width: clamp(min(50vh, 40vw), 26%, 100%);
         transform: scale(1.20) !important; /* <-- Scale the image to fit, keep it !important */
         filter: brightness(100%)
                 saturate(50%)
