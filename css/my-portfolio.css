@@ -103,10 +103,10 @@ section#welcome-heading {
     }
 
     #menu-background-pattern {
-/*        background-image: radial-gradient(
+        background-image: radial-gradient(
                 rgba(255, 255, 255, 0.1) 9%,
                 transparent 10%
-        );*/
+        );
         background-position: 0% 0%;
         background-size: 15vmin 15vmin;
         /*mix-blend-mode: multiply;*/
@@ -282,4 +282,86 @@ section#timeline {
         float: right;
         text-align: left;
     }
+}
+
+section#personal-cv {
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    .cv-section {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+    }
+
+    .cv-name {
+        font-size: 2.5em;
+        font-weight: 700;
+    }
+
+    .cv-title {
+        font-size: 1.2em;
+        color: #6c757d;
+    }
+
+    h3 {
+        border-bottom: 3px solid #007bff;
+        padding-bottom: 5px;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+    }
+
+    .progress {
+        height: 20px;
+        border-radius: 10px;
+    }
+
+    .progress-bar {
+        background-color: #007bff;
+        border-radius: 10px;
+    }
+
+    .skill p {
+        margin: 0;
+    }
+
+    .list-group-item {
+        border: none;
+        padding-left: 0;
+    }
+
+}
+
+section#summary {
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    .cv-name {
+        font-size: 2.5em;
+        font-weight: 700;
+    }
+
+    .cv-title {
+        font-size: 1.2em;
+        color: #6c757d;
+    }
+
+    .card-body {
+        padding: 2rem;
+    }
+
+    .card-text {
+        font-size: 1.2em;
+        color: #6c757d;
+    }
+
+    .display-4 {
+        font-size: 3.5em;
+        font-weight: 700;
+        color: #007bff;
+    }
+
 }
