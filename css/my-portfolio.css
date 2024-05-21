@@ -183,6 +183,29 @@ section#additional-information {
                 margin: 0;
                 padding: 0;
             }
+
+            & > *:first-child {
+                color: white;
+                font-weight: bolder;
+                font-size: 4rem;
+
+                sub, sup {
+                    color: white;
+                    font-size: 1rem;
+                    font-weight: bold;
+                    &:before {
+                        content: '/';
+                        color: #ffffff;
+                        font-size: 1.2rem;
+                        font-weight: normal;
+                        padding: 0 4.5px;
+                    }
+                }
+            }
+
+            & > p:first-of-type {
+                color: white;
+            }
         }
     }
 }
