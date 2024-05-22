@@ -1,10 +1,10 @@
-@import "variables.css";
+@import 'variables.css';
 
 .hero-section /* Hero's Height */ {
-    position: relative;
-    width: 100%;
-    height: calc(100vh - (var(--top-navbar-height) + var(--bottom-navbar-height-colapsed)));
-    overflow: hidden;
+    height   : calc(100vh - (var(--top-navbar-height) + var(--bottom-navbar-height-colapsed)));
+    overflow : hidden;
+    position : relative;
+    width    : 100%;
 }
 
 .NavigationHero /* Basically all styles for HERO */ {
@@ -12,81 +12,86 @@
     .hero-image /* Hero's Background Image */ {
         /* Some styles to make the BG fit */
 
-        background-image: var(--background-hero-image); /* <-- Change BG image here */
-        background-attachment: fixed;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: cover;
-        background-color: var(--background-hero-color); /* <-- Colour underneath BG Image */
+        background-attachment : fixed;
+        background-color      : var(--background-hero-color); /* <-- Colour underneath BG Image */
+        background-image      : var(--background-hero-image); /* <-- Change BG image here */
+        background-position   : center;
+        background-repeat     : no-repeat;
+        background-size       : cover;
 
         /*!*filter: blur(var(--navigation-hero-blurr));*! <-- THIS IS CAUSING ANIMATION LAG ON SAFARI */
-        width: 100%; height: 100%;
-        transform: scale(1.1);
-        z-index: -9999;
+        height                : 100%; transform : scale(1.1);
+        width                 : 100%;
+        z-index               : -9999;
     }
 
     .hero-text /* The content inside HERO */ {
         /* Make it center (I know, it's  bad ;>) */
-        position: absolute;
-        top: 50%; left: 50%;
-        transform: translate(-50%, -50%);
+        align-items : center;
+        color       : var(--description-hero-font-color); /* <-- Base FONT COLOUR*/
+        left        : 50%;
+        margin      : 0;
 
-        color: var(--description-hero-font-color); /* <-- Base FONT COLOUR*/
-        z-index: 100;
-        width: 100vw;
+        padding     : 0 15vw 0 7.5vw; /* If you dont like image is too small, scale it up */
+        position    : absolute;
+        top         : 50%;
 
         /* Position it as you want*/
-        margin: 0;
-        padding: 0 15vw 0 7.5vw; /* If you dont like image is too small, scale it up */
-        align-items: center;
+        transform   : translate(-50%, -50%);
+        width       : 100vw;
+        z-index     : 100;
 
-        h1, h2, p { text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
-        strong {    color: var(--description-hero-strong-color);} }
+        h1, h2, p { text-shadow : 1px 1px 3px rgba(0, 0, 0, 0.5);
 
-        h1 { font-size: var(--description-hero-h1-size); }
-        h2 { font-size: var(--description-hero-h2-size); }
-        p { font-size: var(--description-hero-font-size); }
-        img { background-color: inherit}
+            strong { color : var(--description-hero-strong-color);}
+        }
+
+        h1 { font-size : var(--description-hero-h1-size); }
+
+        h2 { font-size : var(--description-hero-h2-size); }
+
+        p { font-size : var(--description-hero-font-size); }
+
+        img { background-color : inherit}
     }
 
     .image-right /* The image on right */ {
-        height: auto; /* Make it fill the container */
-        width: clamp(min(50vh, 40vw), 26%, 100%);
-        transform: scale(1.20) !important; /* <-- Scale the image to fit, keep it !important */
-        filter: brightness(100%)
-                saturate(50%)
-                grayscale(50%)
-                opacity(90%);
+        filter    : brightness(100%) saturate(50%) grayscale(50%) opacity(90%);
+        height    : auto; /* Make it fill the container */
+        transform : scale(1.20) !important; /* <-- Scale the image to fit, keep it !important */
+        width     : clamp(min(50vh, 40vw), 26%, 100%);
     }
 
     .text-left-section /* The text on left */ {
-        margin: 0;
-        padding: 50px 10% 50px 0;
+        margin  : 0;
+        padding : 50px 10% 50px 0;
     }
 
     button.btn-hero {
 
-        border: none;
-        color: white;
-        padding: .6em 1.2em;
-        font-size: var(--description-hero-font-size);
-        cursor: pointer;
-        transition: background-color 0.8s, transform 0.3s !important;
-        border-radius: 6px;
+        border        : none;
+        border-radius : 6px;
+        color         : white;
+        cursor        : pointer;
+        font-size     : var(--description-hero-font-size);
+        padding       : .6em 1.2em;
+        transition    : background-color 0.8s, transform 0.3s !important;
 
         &:nth-of-type(1) {
-            background-color: var(--button-hero-nth1-color);
-            &:hover { background-color: var(--button-hero-nth1-color-hover);
-                      transition: background-color 0.8s, transform 0.3s !important; }
+            background-color : var(--button-hero-nth1-color);
+
+            &:hover { background-color : var(--button-hero-nth1-color-hover);
+                transition             : background-color 0.8s, transform 0.3s !important; }
         }
 
         &:nth-of-type(2) {
-            background-color: var(--button-hero-nth2-color);
-            margin-left: 10px;
-            &:hover { background-color: var(--button-hero-nth2-color-hover);
-                transition: background-color 0.8s, transform 0.3s !important; }
+            background-color : var(--button-hero-nth2-color);
+            margin-left      : 10px;
+
+            &:hover { background-color : var(--button-hero-nth2-color-hover);
+                transition             : background-color 0.8s, transform 0.3s !important; }
         }
 
-        &:active { transform: translateY(2px); transition: background-color 0.8s, transform 0.3s !important; }
+        &:active { transform : translateY(2px); transition : background-color 0.8s, transform 0.3s !important; }
     }
 }

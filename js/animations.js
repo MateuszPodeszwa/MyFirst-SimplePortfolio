@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     const observerOptions = {
         root: null, // Observing viewport
         rootMargin: "0px",
@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function() {
     };
 
     const fadeInElements = document.querySelectorAll('.fadeIn-onLoad, .shiftIn-onLoad, .shiftJumpIn-onLoad');
-    const observer = new IntersectionObserver((entries, observer) => {
+    const observer = new IntersectionObserver(( entries, observer ) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 // Add delay of 0.5 seconds before triggering the animation

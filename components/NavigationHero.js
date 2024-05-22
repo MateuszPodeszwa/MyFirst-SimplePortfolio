@@ -1,4 +1,5 @@
-class NavigationHero extends HTMLElement {
+class NavigationHero
+    extends HTMLElement {
     constructor() {
         super();
         // It's generally a good practice to initialize properties in the constructor
