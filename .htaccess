@@ -1,0 +1,2 @@
+# Set the index file as the home page
+DirectoryIndex index.html index.php

@@ -39,12 +39,12 @@
 <body id="animation-enabled">
 
 <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const loader = document.getElementById('loading');
-        window.addEventListener('load', function () {
-            loader.style.display = 'none';
-        });
-    });
+	document.addEventListener('DOMContentLoaded', function () {
+		const loader = document.getElementById('loading');
+		window.addEventListener('load', function () {
+			loader.style.display = 'none';
+		});
+	});
 </script>
 
 <div id="loading">
@@ -153,7 +153,7 @@
 	   convallis. Sed vel semper orci. Vivamus sit amet libero nec eros ullamcorper commodo sit amet at libero. Cras ut
 	   lobortis metus. Sed fermentum augue ut risus mattis, ut scelerisque dui tempus. Sed et consequat metus. Duis
 	   aliquet mi ut luctus convallis. Phasellus vitae condimentum sem, nec luctus magna. Sed pharetra diam id ultrices
-	   tempor. Vivamus sed ligula malesuada, blandit ex non, suscipit sem.</p>
+	   tempor. Vivamus sed ligula malesuada, blandit ex non, suscipit sem...</p>
 </section>
 
 <section class="w-100 h-100" id="waterfall-images">
@@ -295,35 +295,35 @@
 </section>
 
 <script>
-    // script.js
-    document.addEventListener("DOMContentLoaded", function () {
-        const resizeGalleryItems = () => {
-            const gallery = document.querySelector('.gallery');
-            const items = document.querySelectorAll('.gallery-item');
-            let columnCount = getComputedStyle(gallery).getPropertyValue('column-count');
-            columnCount = parseInt(columnCount, 10);
+	// script.js
+	document.addEventListener("DOMContentLoaded", function () {
+		const resizeGalleryItems = () => {
+			const gallery = document.querySelector('.gallery');
+			const items = document.querySelectorAll('.gallery-item');
+			let columnCount = getComputedStyle(gallery).getPropertyValue('column-count');
+			columnCount = parseInt(columnCount, 10);
 
-            items.forEach(item => {
-                const itemHeight = item.querySelector('img').offsetHeight;
-                item.style.height = `${itemHeight}px`;
-            });
-        };
+			items.forEach(item => {
+				const itemHeight = item.querySelector('img').offsetHeight;
+				item.style.height = `${itemHeight}px`;
+			});
+		};
 
-        window.addEventListener('resize', resizeGalleryItems);
-        resizeGalleryItems();
-    });
+		window.addEventListener('resize', resizeGalleryItems);
+		resizeGalleryItems();
+	});
 
 </script>
 
 <script>
-    const menu = document.getElementById("menu");
+	const menu = document.getElementById("menu");
 
-    Array.from(document.getElementsByClassName("menu-item"))
-         .forEach(( item, index ) => {
-             item.onmouseover = () => {
-                 menu.dataset.activeIndex = index;
-             }
-         });
+	Array.from(document.getElementsByClassName("menu-item"))
+	     .forEach(( item, index ) => {
+		     item.onmouseover = () => {
+			     menu.dataset.activeIndex = index;
+		     }
+	     });
 </script>
 <script crossorigin="anonymous"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
