@@ -24,3 +24,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
     fadeInElements.forEach(el => observer.observe(el));
 });
+
+// Disable dragging of images
+document.addEventListener('dragstart', function ( e ) {
+    if (e.target.nodeName === 'IMG') {
+        e.preventDefault();
+    }
+}, false);
