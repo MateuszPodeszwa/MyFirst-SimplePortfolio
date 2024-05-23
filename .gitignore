@@ -39,6 +39,8 @@
 !.vscode/launch.json
 !.vscode/extensions.json
 *.code-workspace
+.idea
+.idea.*
 
 # Local History for Visual Studio Code
 .history/
