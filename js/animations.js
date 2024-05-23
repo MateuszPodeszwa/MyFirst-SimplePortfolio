@@ -25,6 +25,18 @@ document.addEventListener("DOMContentLoaded", function () {
     fadeInElements.forEach(el => observer.observe(el));
 });
 
+// Disable right-click on media tags and elements with the class .blocked-right-click
+document.addEventListener('contextmenu', function ( e ) {
+    // List of media tags
+    const mediaTags = [ 'IMG', 'VIDEO', 'AUDIO' ];
+
+    // Check if the target element is a media tag or has the .blocked-right-click class
+    if (mediaTags.includes(e.target.tagName) || e.target.classList.contains('blocked-right-click')) {
+        e.preventDefault();
+    }
+}, false);
+
+
 // Disable dragging of images
 document.addEventListener('dragstart', function ( e ) {
     if (e.target.nodeName === 'IMG') {
