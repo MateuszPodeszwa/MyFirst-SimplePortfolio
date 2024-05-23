@@ -2,77 +2,82 @@
 <!--Set the language of your website-->
 <html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Portfolio</title>
-    <!-- CSS Files -->
-    <link href="./css/bootstrap.css" rel="stylesheet"> <!-- Main Bootstrap File -->
-    <link rel="stylesheet" href="./css/animations.css"> <!-- Main CSS Animation File -->
-    <link rel="stylesheet" href="css/navigation-bar.css"> <!-- Navigation bar CSS -->
-    <link rel="stylesheet" href="./css/loader.css"> <!-- File for loader -->
-    <link rel="stylesheet" href="./css/navigation-hero.css"> <!-- Hero image underneath the navigation bar-->
+	<meta charset="UTF-8">
+	<meta content="width=device-width, initial-scale=1.0" name="viewport">
+	<title>Simple Portfolio</title>
+	<!-- CSS Files -->
+	<link href="./css/bootstrap.css" rel="stylesheet"> <!-- Main Bootstrap File -->
+	<link href="./css/animations.css" rel="stylesheet"> <!-- Main CSS Animation File -->
+	<link href="css/navigation-bar.css" rel="stylesheet"> <!-- Navigation bar CSS -->
+	<link href="./css/loader.css" rel="stylesheet"> <!-- File for loader -->
+	<link href="./css/navigation-hero.css" rel="stylesheet"> <!-- Hero image underneath the navigation bar-->
 
-    <!-- Importing Components -->
-    <script src="components/NavigationBar.js"></script>
+	<!-- Importing Components -->
+	<script src="components/NavigationBar.js"></script>
 
 </head>
 <body>
-
+ 
 <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const loader = document.getElementById('loading');
-        window.addEventListener('load', function() {
-            loader.style.display = 'none';
-        });
-    });
+	document.addEventListener('DOMContentLoaded', function () {
+		const loader = document.getElementById('loading');
+		window.addEventListener('load', function () {
+			loader.style.display = 'none';
+		});
+	});
 </script>
 
 <navigation-bar></navigation-bar>
 
 
 <div id="loading">
-    <div class="spinner"></div>
+	<div class="spinner"></div>
 </div>
 
 
-
 <section class="hero-section">
-    <div class="hero-image">
-        <div class="hero-text">
-            <h1 class="shiftJumpIn-onLoad">Example Title</h1>
-            <h3 class="shiftJumpIn-onLoad">Subtitle Text</h3>
-            <p class="shiftJumpIn-onLoad">Some example description to elaborate the purpose of the call to action.</p>
-            <button class="btn-hero fadeIn-onLoad">Learn More</button>
-        </div>
-    </div>
+	<div class="hero-image">
+		<div class="hero-text">
+			<h1 class="shiftJumpIn-onLoad">Example Title</h1>
+			<h3 class="shiftJumpIn-onLoad">Subtitle Text</h3>
+			<p class="shiftJumpIn-onLoad">Some example description to elaborate the purpose of the call to action.</p>
+			<button class="btn-hero fadeIn-onLoad">Learn More</button>
+		</div>
+	</div>
 </section>
 
 
 <!-- Navigation Bar -->
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <a class="navbar-brand" href="#">Your Logo</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-            <li class="nav-item active">
-                <a class="nav-link" href="#">Home <span class="visually-hidden">(current)</span></a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#">About</a>
-            </li>
-            <!-- Add other navigation items here -->
-        </ul>
-    </div>
+	<a class="navbar-brand" href="#">Your Logo</a>
+	<button aria-controls="navbarNav"
+	        aria-expanded="false"
+	        aria-label="Toggle navigation"
+	        class="navbar-toggler"
+	        data-bs-target="#navbarNav"
+	        data-bs-toggle="collapse"
+	        type="button">
+		<span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNav">
+		<ul class="navbar-nav ms-auto">
+			<li class="nav-item active">
+				<a class="nav-link" href="#">Home <span class="visually-hidden">(current)</span></a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="#">About</a>
+			</li>
+			<!-- Add other navigation items here -->
+		</ul>
+	</div>
 </nav>
 
 
 <!-- Hero Section -->
 <div class="p-5 bg-light text-center">
-    <h1 class="display-4 shiftJumpIn-onLoad">Simple Portfolio</h1>
-    <p class="lead">Your gateway to stunning portfolios</p>
-    <a href="#" class="btn btn-primary">View Services</a>
+	<h1 class="display-4 shiftJumpIn-onLoad">Simple Portfolio</h1>
+	<p class="lead">Your gateway to stunning portfolios</p>
+	<a class="btn btn-primary" href="#">View Services</a>
 </div>
 
 <!-- Bootstrap Bundle JS -->
@@ -81,191 +86,192 @@
 
 <!-- Testimonials Section -->
 <section class="testimonials">
-    <div class="container py-5 text-center">
-        <h2>Testimonials</h2>
-        <p class="mb-4">What some recent clients say about their experience with Simple Portfolio</p>
+	<div class="container py-5 text-center">
+		<h2>Testimonials</h2>
+		<p class="mb-4">What some recent clients say about their experience with Simple Portfolio</p>
 
-        <div class="row">
-            <div class="col-md-4 mb-3">
-                <div class="card">
-                    <img class="card-img-top" src="path_to_client_image" alt="Client Name">
-                    <div class="card-body">
-                        <h5 class="card-title">Client Name</h5>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    </div>
-                </div>
-            </div>
+		<div class="row">
+			<div class="col-md-4 mb-3">
+				<div class="card">
+					<img alt="Client Name" class="card-img-top" src="path_to_client_image">
+					<div class="card-body">
+						<h5 class="card-title">Client Name</h5>
+						<p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+						                     content.</p>
+					</div>
+				</div>
+			</div>
 
-            <!-- Repeat for the other testimonials -->
-        </div>
-    </div>
+			<!-- Repeat for the other testimonials -->
+		</div>
+	</div>
 </section>
 
 <!-- Services Section -->
 <section class="services bg-light">
-    <div class="container py-5">
-        <h2 class="text-center">Services</h2>
-        <p class="text-center">From our battle-tested process to our reliable client care, we’re here for you.</p>
+	<div class="container py-5">
+		<h2 class="text-center">Services</h2>
+		<p class="text-center">From our battle-tested process to our reliable client care, we’re here for you.</p>
 
-        <div class="row">
-            <!-- Service Item -->
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img class="card-img-top" src="path_to_service_image" alt="Service Title">
-                    <div class="card-body">
-                        <h5 class="card-title">Service Title</h5>
-                        <p class="card-text">Description of the service.</p>
-                        <a href="#" class="btn btn-outline-primary">Read more</a>
-                    </div>
-                </div>
-            </div>
+		<div class="row">
+			<!-- Service Item -->
+			<div class="col-md-4 mb-4">
+				<div class="card">
+					<img alt="Service Title" class="card-img-top" src="path_to_service_image">
+					<div class="card-body">
+						<h5 class="card-title">Service Title</h5>
+						<p class="card-text">Description of the service.</p>
+						<a class="btn btn-outline-primary" href="#">Read more</a>
+					</div>
+				</div>
+			</div>
 
-            <!-- Repeat for each service -->
+			<!-- Repeat for each service -->
 
-        </div>
-    </div>
+		</div>
+	</div>
 </section>
 
 <!-- Contact Section -->
 <section class="contact">
-    <div class="container py-5">
-        <h2 class="text-center">Contact Us</h2>
-        <p class="text-center">Feel free to give us a call or send us an email with your questions or comments.</p>
+	<div class="container py-5">
+		<h2 class="text-center">Contact Us</h2>
+		<p class="text-center">Feel free to give us a call or send us an email with your questions or comments.</p>
 
-        <div class="row">
-            <!-- Contact Form -->
-            <div class="col-lg-6 mb-4">
-                <form>
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" class="form-control" id="name" placeholder="Your Name">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email address</label>
-                        <input type="email" class="form-control" id="email" placeholder="name@example.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" class="form-control" id="phone" placeholder="555-555-5555">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea class="form-control" id="message" rows="3"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Submit</button>
-                </form>
-            </div>
+		<div class="row">
+			<!-- Contact Form -->
+			<div class="col-lg-6 mb-4">
+				<form>
+					<div class="form-group">
+						<label for="name">Name</label>
+						<input class="form-control" id="name" placeholder="Your Name" type="text">
+					</div>
+					<div class="form-group">
+						<label for="email">Email address</label>
+						<input class="form-control" id="email" placeholder="name@example.com" type="email">
+					</div>
+					<div class="form-group">
+						<label for="phone">Phone Number</label>
+						<input class="form-control" id="phone" placeholder="555-555-5555" type="tel">
+					</div>
+					<div class="form-group">
+						<label for="message">Message</label>
+						<textarea class="form-control" id="message" rows="3"></textarea>
+					</div>
+					<button class="btn btn-primary" type="submit">Submit</button>
+				</form>
+			</div>
 
-            <!-- Contact Details -->
-            <div class="col-lg-6">
-                <ul class="list-group">
-                    <li class="list-group-item">Email: contact@example.com</li>
-                    <li class="list-group-item">Phone: 555-555-5555</li>
-                    <li class="list-group-item">Address: 123 Business Rd, City, Country</li>
-                </ul>
-            </div>
-        </div>
-    </div>
+			<!-- Contact Details -->
+			<div class="col-lg-6">
+				<ul class="list-group">
+					<li class="list-group-item">Email: contact@example.com</li>
+					<li class="list-group-item">Phone: 555-555-5555</li>
+					<li class="list-group-item">Address: 123 Business Rd, City, Country</li>
+				</ul>
+			</div>
+		</div>
+	</div>
 </section>
 
 <!-- Portfolio Section -->
 <section class="portfolio">
-    <div class="container py-5">
-        <h2 class="text-center">Our Work</h2>
-        <p class="text-center">Explore our previous projects</p>
+	<div class="container py-5">
+		<h2 class="text-center">Our Work</h2>
+		<p class="text-center">Explore our previous projects</p>
 
-        <div class="row">
-            <!-- Portfolio Item -->
-            <div class="col-md-4 mb-4">
-                <div class="card">
-                    <img class="card-img-top" src="path_to_project_image" alt="Project Name">
-                    <div class="card-body">
-                        <h5 class="card-title">Project Name</h5>
-                        <p class="card-text">Short description of the project.</p>
-                        <a href="#" class="btn btn-outline-secondary">Learn more</a>
-                    </div>
-                </div>
-            </div>
+		<div class="row">
+			<!-- Portfolio Item -->
+			<div class="col-md-4 mb-4">
+				<div class="card">
+					<img alt="Project Name" class="card-img-top" src="path_to_project_image">
+					<div class="card-body">
+						<h5 class="card-title">Project Name</h5>
+						<p class="card-text">Short description of the project.</p>
+						<a class="btn btn-outline-secondary" href="#">Learn more</a>
+					</div>
+				</div>
+			</div>
 
-            <!-- Repeat for each project -->
+			<!-- Repeat for each project -->
 
-        </div>
-    </div>
+		</div>
+	</div>
 </section>
 
 <!-- Pricing Section -->
 <section class="pricing py-5 bg-light">
-    <div class="container">
-        <h2 class="text-center">Pricing</h2>
-        <p class="text-center">Simple, straightforward pricing. Learn more about our packages and plans.</p>
-        <div class="card-deck">
+	<div class="container">
+		<h2 class="text-center">Pricing</h2>
+		<p class="text-center">Simple, straightforward pricing. Learn more about our packages and plans.</p>
+		<div class="card-deck">
 
-            <!-- Pricing Plan -->
-            <div class="card mb-4">
-                <div class="card-header">
-                    <h3 class="my-0 font-weight-normal">Free</h3>
-                </div>
-                <div class="card-body">
-                    <h4 class="card-title pricing-card-title">$0 <small class="text-muted">/ mo</small></h4>
-                    <ul class="list-unstyled mt-3 mb-4">
-                        <li>10 users included</li>
-                        <li>2 GB of storage</li>
-                        <li>Email support</li>
-                        <li>Help center access</li>
-                    </ul>
-                    <button type="button" class="btn btn-lg btn-block btn-outline-primary">Sign up for free</button>
-                </div>
-            </div>
+			<!-- Pricing Plan -->
+			<div class="card mb-4">
+				<div class="card-header">
+					<h3 class="my-0 font-weight-normal">Free</h3>
+				</div>
+				<div class="card-body">
+					<h4 class="card-title pricing-card-title">$0 <small class="text-muted">/ mo</small></h4>
+					<ul class="list-unstyled mt-3 mb-4">
+						<li>10 users included</li>
+						<li>2 GB of storage</li>
+						<li>Email support</li>
+						<li>Help center access</li>
+					</ul>
+					<button class="btn btn-lg btn-block btn-outline-primary" type="button">Sign up for free</button>
+				</div>
+			</div>
 
-            <!-- Repeat for each pricing tier -->
+			<!-- Repeat for each pricing tier -->
 
-        </div>
-    </div>
+		</div>
+	</div>
 </section>
 
 <!-- Footer Section -->
 <footer class="footer bg-dark text-white py-4">
-    <div class="container">
-        <div class="row">
-            <!-- Quick Links -->
-            <div class="col-lg-4 mb-3 mb-lg-0">
-                <h4>Quick Links</h4>
-                <ul class="list-unstyled">
-                    <li><a href="#" class="text-white">About Us</a></li>
-                    <li><a href="#" class="text-white">Services</a></li>
-                    <!-- More links -->
-                </ul>
-            </div>
+	<div class="container">
+		<div class="row">
+			<!-- Quick Links -->
+			<div class="col-lg-4 mb-3 mb-lg-0">
+				<h4>Quick Links</h4>
+				<ul class="list-unstyled">
+					<li><a class="text-white" href="#">About Us</a></li>
+					<li><a class="text-white" href="#">Services</a></li>
+					<!-- More links -->
+				</ul>
+			</div>
 
-            <!-- Contact Info -->
-            <div class="col-lg-4 mb-3 mb-lg-0">
-                <h4>Contact Info</h4>
-                <ul class="list-unstyled">
-                    <li>Email: info@example.com</li>
-                    <li>Phone: +1 555 123456</li>
-                    <!-- More info -->
-                </ul>
-            </div>
+			<!-- Contact Info -->
+			<div class="col-lg-4 mb-3 mb-lg-0">
+				<h4>Contact Info</h4>
+				<ul class="list-unstyled">
+					<li>Email: info@example.com</li>
+					<li>Phone: +1 555 123456</li>
+					<!-- More info -->
+				</ul>
+			</div>
 
-            <!-- Social Media Icons -->
-            <div class="col-lg-4">
-                <h4>Follow Us</h4>
-                <!-- Make sure to include your own Font Awesome kit for icons -->
-                <a href="#" class="text-white me-2">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-                <a href="#" class="text-white me-2">
-                    <i class="fab fa-twitter"></i>
-                </a>
-                <!-- More icons -->
-            </div>
-        </div>
+			<!-- Social Media Icons -->
+			<div class="col-lg-4">
+				<h4>Follow Us</h4>
+				<!-- Make sure to include your own Font Awesome kit for icons -->
+				<a class="text-white me-2" href="#">
+					<i class="fab fa-facebook-f"></i>
+				</a>
+				<a class="text-white me-2" href="#">
+					<i class="fab fa-twitter"></i>
+				</a>
+				<!-- More icons -->
+			</div>
+		</div>
 
-        <!-- Copyright -->
-        <div class="text-center mt-4">
-            <p class="text-muted mb-0">&copy; 2024 Simple Portfolio. All Rights Reserved.</p>
-        </div>
-    </div>
+		<!-- Copyright -->
+		<div class="text-center mt-4">
+			<p class="text-muted mb-0">&copy; 2024 Simple Portfolio. All Rights Reserved.</p>
+		</div>
+	</div>
 </footer>
 
 <!-- Including Font Awesome for Social Icons -->

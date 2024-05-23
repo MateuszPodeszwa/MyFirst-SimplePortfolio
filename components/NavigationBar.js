@@ -1,25 +1,26 @@
 /*
-********************************************************************
-* NAVIGATION BAR HTML
-********************************************************************
-* IMPORTANT:
-* - This file should only contain HTML markup specific to the
-*   navigation bar.
-* - DO NOT embed JavaScript or CSS directly in this file. Instead,
-*   import any necessary styles and scripts into your main layout
-*   to ensure encapsulation and to prevent interference with other
-*   components.
-*
-* Consideration:
-* - Transitioning to a shadow DOM approach is an option, though it
-*   may lead to compatibility issues with libraries like Bootstrap.
-*
-********************************************************************
-*/
+ ********************************************************************
+ * NAVIGATION BAR HTML
+ ********************************************************************
+ * IMPORTANT:
+ * - This file should only contain HTML markup specific to the
+ *   navigation bar.
+ * - DO NOT embed JavaScript or CSS directly in this file. Instead,
+ *   import any necessary styles and scripts into your main layout
+ *   to ensure encapsulation and to prevent interference with other
+ *   components.
+ *
+ * Consideration:
+ * - Transitioning to a shadow DOM approach is an option, though it
+ *   may lead to compatibility issues with libraries like Bootstrap.
+ *
+ ********************************************************************
+ */
 
-let email = "podinatubie+e1d3@gmail.com";
+let email = "xxx@gmail.com";
 
-class NavigationBar extends HTMLElement {
+class NavigationBar
+    extends HTMLElement {
     constructor() {
         super();
         this.current = this.getAttribute('active');
@@ -30,7 +31,7 @@ class NavigationBar extends HTMLElement {
             <header class="sticky-top">
                 <div class="top-navbar" id="topNavbar">
                     <div class="d-flex justify-content-between align-items-center h-100 px-3">
-                        <img src="/img/brand/upscaler-logotext.light-2x.jpg" alt="Logo" class="logo pt-3 pb-3" id="navbar-logo">
+                        <img src="../img/brand/upscaler-logotext.light-2x.jpg" alt="Logo" class="logo pt-3 pb-3" id="navbar-logo">
                         <div class="contact-info d-flex align-items-center">
                             <a href="mailto:your_email@example.com" class="email d-flex align-items-center text-decoration-none">
                                 <span>${email}</span>
@@ -68,7 +69,7 @@ class NavigationBar extends HTMLElement {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-    
+
     var topNavbar = document.getElementById('topNavbar');
     var bottomNavbar = document.getElementById('bottomNavbar');
     var navbarLogo = document.getElementById('navbar-logo');
@@ -100,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
         // ========================================
 
         // Function to check if the specified element has passed the top of the viewport
-        function hasPassedTopOfViewport(elementId) {
+        function hasPassedTopOfViewport( elementId ) {
             // Get the element by ID
             var element = document.getElementById(elementId);
 

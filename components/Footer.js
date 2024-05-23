@@ -1,23 +1,24 @@
 /*
-********************************************************************
-* NAVIGATION BAR HTML
-********************************************************************
-* IMPORTANT:
-* - This file should only contain HTML markup specific to the
-*   navigation bar.
-* - DO NOT embed JavaScript or CSS directly in this file. Instead,
-*   import any necessary styles and scripts into your main layout
-*   to ensure encapsulation and to prevent interference with other
-*   components.
-*
-* Consideration:
-* - Transitioning to a shadow DOM approach is an option, though it
-*   may lead to compatibility issues with libraries like Bootstrap.
-*
-********************************************************************
-*/
+ ********************************************************************
+ * NAVIGATION BAR HTML
+ ********************************************************************
+ * IMPORTANT:
+ * - This file should only contain HTML markup specific to the
+ *   navigation bar.
+ * - DO NOT embed JavaScript or CSS directly in this file. Instead,
+ *   import any necessary styles and scripts into your main layout
+ *   to ensure encapsulation and to prevent interference with other
+ *   components.
+ *
+ * Consideration:
+ * - Transitioning to a shadow DOM approach is an option, though it
+ *   may lead to compatibility issues with libraries like Bootstrap.
+ *
+ ********************************************************************
+ */
 
-class Footer extends HTMLElement {
+class Footer
+    extends HTMLElement {
     constructor() {
         super();
         this.connectedCallback()
@@ -141,8 +142,8 @@ class Footer extends HTMLElement {
             
               <!-- Copyright -->
               <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
-                © 2021 Copyright:
-                <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                © 2024 Copyright: 
+                <a class="text-reset fw-bold" href="#">Mateusz Podeszwa</a>
               </div>
               <!-- Copyright -->
             </footer>
