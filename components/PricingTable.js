@@ -1,96 +1,119 @@
-class PricingTable extends HTMLElement {
+class PricingTable
+    extends HTMLElement {
     constructor() {
         super();
-        const shadowRoot = this.attachShadow({ mode: 'open' });
+        const shadowRoot = this.attachShadow({mode: 'open'});
     }
 
     connectedCallback() {
 
         this.shadowRoot.innerHTML = `
             <style>
-                @import "/css/base.css";
+                @import '/css/base.css';
                 
                 div.section {
-                    list-style: none;
-                    display: grid; place-items: center;
+                    display    : grid;
+                    list-style : none; place-items : center;
                 }
-
+                
                 .pricing-plans {
-                  padding: 0;
-                  gap: 21px;
-                  width: 1300px;
-                  display: grid;
-                  grid-template-columns: 1fr 1fr 1fr;
-                  text-wrap: pretty;
+                    display               : grid;
+                    align-items           : stretch !important; /* This ensures all items stretch to the same height */
+                    max-width             : 1300px;
+                    margin                : 0;
+                    padding               : 0;
+                    text-wrap             : pretty;
+                    gap                   : 20px;
+                    grid-column           : 1 / 1 / 1;
+                    grid-template-columns : 1fr 1fr 1fr;
+                
+                    @media (width < 1400px) {
+                        padding-right         : 10px;
+                        padding-left          : 10px;
+                        grid-template-columns : 1fr 1fr;
+                
+                        .pricing-card:last-child {
+                            width       : 100%;
+                            grid-column : 1 / -1; /* Stretching the third item across all columns */
+                        }
+                    }
+                
+                    @media (width < 1200px) {
+                        grid-template-columns : 1fr;
+                        .pricing-card {
+                            width : 100%;
+                        }
+                    }
                 }
-
+                
                 .pricing-card {
-                  color: #111;
-                  padding: 40px;
-                  background-color: #fff;
-                  display: grid;
-                  gap: 24px;
-                  border-radius: 16px;
-                  border: 1px solid #ccc;
+                    display          : grid;
+                    padding          : 40px;
+                    color            : #111;
+                    border           : 1px solid #ccc;
+                    border-radius    : 16px;
+                    background-color : #fff;
+                    gap              : 24px;
                 }
-
+                
                 .pricing-card.premium {
-                  background-color: #111;
-                  color: #f7f7f7;
-                  -webkit-font-smoothing: antialiased;
+                    color                  : #f7f7f7;
+                    background-color       : #111;
+                    -webkit-font-smoothing : antialiased;
                 }
-
+                
                 .premium .pricing-card__ul li::before {
-                  color: #3399FF;
+                    color : #3399FF;
                 }
                 
                 .pricing-card__meta {
-                  display: grid;
-                  gap: 24px;
+                    display : grid;
+                    gap     : 24px;
                 }
-
+                
                 .pricing-card__title {
-                  margin-bottom: 8px;
-                  font-size: 24px;
-                  text-transform: uppercase;
-                  font-weight: bold;
+                    font-size      : 24px;
+                    font-weight    : bold;
+                    margin-bottom  : 8px;
+                    text-transform : uppercase;
                 }
                 
                 .pricing-card__desc {
-                  font-size: 16px;
-                  line-height: 1.5;
+                    font-size   : 16px;
+                    line-height : 1.5;
                 }
-
+                
                 .pricing-card__price {
-                  font-size: 48px;
-                  font-weight: bold;
-                  display: flex;
-                  align-items: baseline;
-                  gap: 4px;
+                    font-size   : 48px;
+                    font-weight : bold;
+                    display     : flex;
+                    align-items : baseline;
+                    gap         : 4px;
                 }
                 
                 .pricing-card__price sub {
-                  font-size: 14px;
-                  font-weight: 600;
+                    font-size   : 14px;
+                    font-weight : 600;
                 }
-
+                
                 .pricing-card__ul {
-                  list-style: none;
+                    list-style : none;
                 }
                 
                 .pricing-card__ul li {
-                  padding-bottom: 12px;
-                  font-size: 16px;
-                  margin-left: 36px;
-                  line-height: 1.5;
+                    font-size      : 16px;
+                    line-height    : 1.5;
+                    margin-left    : 36px;
+                    padding-bottom : 12px;
                 }
+                
                 .pricing-card__ul li::before {
-                  content: '✓';
-                  margin-left: -32px;
-                  margin-right: 10px;
-                  font-weight: 600;
-                  color: #007FFF;
-                  font-size: 20px;
+                    font-size    : 20px;
+                    font-weight  : 600;
+                    margin-right : 10px;
+                    margin-left  : -32px;
+                    content      : '✓';
+                    color        : #007FFF;
                 }
 
             </style>
