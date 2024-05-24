@@ -48,6 +48,12 @@ img {
 
 }
 
+section#features {
+    padding       : 10px 20px;
+    border-radius : 6px;
+    background    : var(--background-secondary-color);
+}
+
 /* PORTFOLIO GRID SECTION (INCLUDES THE COMPONENT) */
 
 #portfolio-grid {
