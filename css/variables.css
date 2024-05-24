@@ -10,7 +10,7 @@ html#light-mode /* Light-mode colour scheme */ {
     --background-primary-color   : #0f161e; /*Background, Top Navbar*/
     --background-darker-color    : #050c14; /*Bottom navbar, Hero Background*/
     --background-secondary-color : #4c6473;
-    --background-top-navagation  : white;
+    --background-top-navagation  : #192028;
 
     --text-primary-color         : #bacbd9;
     --text-contrast-color        : white;

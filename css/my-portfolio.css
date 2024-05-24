@@ -27,6 +27,7 @@ section#welcome-heading {
         align-items : center;
         width       : inherit;
         height      : inherit;
+        background  : var(--background-darker-color);
 
         #menu-items {
             position       : relative;

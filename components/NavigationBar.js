@@ -31,7 +31,7 @@ class NavigationBar
             <header class="sticky-top">
                 <div class="top-navbar" id="topNavbar">
                     <div class="d-flex justify-content-between align-items-center h-100 px-3">
-                        <img src="../img/brand/upscaler-logotext.light-2x.jpg" alt="Logo" class="logo pt-3 pb-3" id="navbar-logo">
+                        <img src="../img/brand/upscaler-logotext.light-2x-white.png" alt="Logo" class="logo pt-3 pb-3" id="navbar-logo">
                         <div class="contact-info d-flex align-items-center">
                             <a href="mailto:your_email@example.com" class="email d-flex align-items-center text-decoration-none">
                                 <span>${email}</span>

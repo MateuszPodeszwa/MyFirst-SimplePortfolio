@@ -3,76 +3,79 @@
 @import 'variables.css';
 
 .bottom-navbar {
-    background: var(--color-bg-bottom-navbar);
-    height: var(--bottom-navbar-height);
-    padding: 0;
-    color: var(--color-text-nav-links);
+    height     : var(--bottom-navbar-height);
+    padding    : 0;
+    color      : var(--color-text-nav-links);
+    background : var(--color-bg-bottom-navbar);
 }
 
 /* While implementing navigation bar on other sites, ensure you include it between span with id navigation-bar */
 span#navigation-bar {
 
     .top-navbar {
-        background-color: var(--color-bg-top-navbar);
-        height: var(--top-navbar-height);
-        padding: 0 var(--spacing-navbar-padding);
-        transition: height var(--base-animation-duration) ease-in-out,
-                    max-height var(--base-animation-duration) ease-in-out;
+        height           : var(--top-navbar-height);
+        padding          : 0 var(--spacing-navbar-padding);
+        transition       : height var(--base-animation-duration) ease-in-out,
+        max-height var(--base-animation-duration) ease-in-out;
+        color            : var(--color-text-nav-links);
+        background-color : var(--color-bg-top-navbar);
     }
 
     .logo {
-        padding-top: 0;
-        padding-bottom: 0;
-        max-height: 100%;
-        background-color: inherit;
+        max-height       : 100%;
+        padding-top      : 0;
+        padding-bottom   : 0;
+        opacity          : .8;
+        background-color : inherit;
+        mix-blend-mode   : difference;
     }
 
     .email {
-        color: inherit;
-        font-size: var(--font-paragraph-size);
+        font-size : var(--font-paragraph-size);
+        color     : inherit;
 
         span {
-            max-width: var(--email-text-max-size); /* Adjust as needed */
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+            overflow      : hidden;
+            max-width     : var(--email-text-max-size); /* Adjust as needed */
+            white-space   : nowrap;
+            text-overflow : ellipsis;
         }
     }
 
     .email-icon {
-        font-size: var(--font-size-email-icon);
+        font-size : var(--font-size-email-icon);
     }
 
     .top-navbar + .bottom-navbar-temp {
-        margin-top: 0;
+        margin-top : 0;
     }
 
-    @media (min-width: 992px) {
+    @media (min-width : 992px) {
         /* Adjusts for large devices with a viewport width of 992px and up */
         .navbar {
-            height: var(--bottom-navbar-height-colapsed);
-            align-items: center; /* Aligns navbar items vertically */
+            align-items : center; /* Aligns navbar items vertically */
+            height      : var(--bottom-navbar-height-colapsed);
         }
 
         .navbar-nav {
-            align-items: center; /* Ensures nav items are centered vertically */
-            margin-left: var(--spacing-navbar-padding);
-            margin-right: var(--spacing-navbar-padding);
+            align-items  : center; /* Ensures nav items are centered vertically */
+            margin-right : var(--spacing-navbar-padding);
+            margin-left  : var(--spacing-navbar-padding);
         }
     }
-    @media (max-width: 992px) {
+    @media (max-width : 992px) {
         .navbar-nav, .navbar-toggler {
-            margin-left: var(--spacing-navbar-padding);
-            margin-right: var(--spacing-navbar-padding);
-            padding: var(--spacing-between-mobile) 0; /* Mobile menu item group padding */
-            align-items: flex-start; /* Ensures nav items are centered vertically */
-            width: 100%;
+            align-items  : flex-start; /* Ensures nav items are centered vertically */
+            width        : 100%;
+            margin-right : var(--spacing-navbar-padding);
+            margin-left  : var(--spacing-navbar-padding);
+            padding      : var(--spacing-between-mobile) 0; /* Mobile menu item group padding */
 
             p, a, button, li, ul {
-                padding-bottom: var(--spacing-between-links-mobile);
+                padding-bottom : var(--spacing-between-links-mobile);
 
                 &:last-child {
-                    padding-bottom: calc(var(--spacing-between-links-mobile) * 32.5%);
+                    padding-bottom : calc(var(--spacing-between-links-mobile) * 32.5%);
                 }
             }
         }
