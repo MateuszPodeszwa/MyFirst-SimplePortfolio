@@ -38,7 +38,7 @@ class NavigationHero
                             </button>
                         </div>
                     <div class="col-md-5 overlay">
-                       <img class="image-right fadeIn-onLoad" src="/img/prof-background-removed.png" alt="Image">
+                       <img class="image-right fadeIn-onLoad" src="/img/profaqua.png" alt="Image">
                     </div>
                     </div>
             </section>
