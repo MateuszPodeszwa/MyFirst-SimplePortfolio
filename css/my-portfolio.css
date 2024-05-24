@@ -69,7 +69,7 @@ section#welcome-heading {
                 opacity : 1;
             }
         }
- 
+
         &[data-active-index='0'] > #menu-background-pattern {
             background-position : 0% -25%;
         }
@@ -150,7 +150,7 @@ section#additional-information {
     min-height      : 200px;
     padding         : 10px 40px;
     color           : var(--color-text);
-    background      : var(--background-contrast-color);
+    background      : var(--background-darker-color);
     isolation       : isolate;
 
     h2, h1 {
