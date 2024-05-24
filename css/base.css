@@ -13,7 +13,7 @@ body {
 
 /* Disable right-click on images */
 img {
-    cursor : none;
+    cursor : auto;
 
     .not-allowed {
         -khtml-user-select    : none; /* Konqueror */

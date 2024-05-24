@@ -20,6 +20,12 @@ img {
     height        : 100%;
     border-radius : 6px;
     aspect-ratio  : 1/1; /* Ensure it is a square */
+    @media (width < 992px) {
+        max-width       : fit-content;
+        aspect-ratio    : 2/1;
+        object-position : top;
+        object-fit      : fill;
+    }
 }
 
 #about .about-image img /* IMG Element */ {
@@ -57,6 +63,8 @@ section#features {
 /* PORTFOLIO GRID SECTION (INCLUDES THE COMPONENT) */
 
 #portfolio-grid {
+
+    display : grid;
 
     div.row col {
         background : var(--color-bg-bottom-navbar);

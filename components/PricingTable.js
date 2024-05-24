@@ -10,6 +10,7 @@ class PricingTable
         this.shadowRoot.innerHTML = `
             <style>
                 @import '/css/base.css';
+                @import '/css/variables.css';
                 
                 div.section {
                     display    : grid;
@@ -19,7 +20,7 @@ class PricingTable
                 .pricing-plans {
                     display               : grid;
                     align-items           : stretch !important; /* This ensures all items stretch to the same height */
-                    max-width             : 1300px;
+                    max-width             : var(--page-max-width);
                     margin                : 0;
                     padding               : 0;
                     text-wrap             : pretty;
@@ -49,16 +50,16 @@ class PricingTable
                 .pricing-card {
                     display          : grid;
                     padding          : 40px;
-                    color            : #111;
-                    border           : 1px solid #ccc;
+                    color            : var(--text-primary-color);
+                    border           : 1px solid var(--background-darker-color);
                     border-radius    : 16px;
-                    background-color : #fff;
+                    background-color : var(--background-top-navagation);
                     gap              : 24px;
                 }
                 
                 .pricing-card.premium {
-                    color                  : #f7f7f7;
-                    background-color       : #111;
+                    color            : var(--text-primary-color);
+                    background-color       : var(--background-darker-color);
                     -webkit-font-smoothing : antialiased;
                 }
                 
