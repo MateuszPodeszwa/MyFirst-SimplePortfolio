@@ -1,14 +1,15 @@
 /* MY PORTFOLIO */
 
 :root.my-portfolio {
-    --col-bg-primary      : white;
+    --col-bg-primary      : var(--background-primary-color);
     --col-circle-frame-bg : rgb(35, 35, 35);
     --col-header-bg       : rgb(35, 35, 35);
-    --page-side-margin    : 20vw;
+    --page-side-margin    : 10vw;
     --color-text          : var(--text-contrast-color);
 }
 
 body {
+    color            : var(--text-primary-color);
     background-color : var(--col-bg-primary);
 }
 
@@ -222,79 +223,10 @@ section#additional-information {
     }
 }
 
-
-section#meet-me {
-    /* Section Styles */
-    position           : relative;
-    display            : flex;
-    align-items        : center;
-    flex-direction     : column;
-    justify-content    : center;
-    width              : 100vw;
-
-    height             : fit-content;
-    margin-top         : 50px;
-    margin-bottom      : 0;
-    padding            : 100px var(--page-side-margin) 100px var(--page-side-margin);
-    text-align         : center;
-
-    color              : #252525;
-    background         : #d5d5d5;
-    --page-side-margin : 30vw;
-
-    &::after {
-        position   : absolute;
-        z-index    : -10;
-        bottom     : 0;
-        left       : 0;
-        width      : 100%;
-        height     : 100%;
-        content    : '';
-        transform  : translateY(50%) skewY(8deg);
-        background : #d5d5d5;
-    }
-
-    &::before {
-        position   : absolute;
-        z-index    : -15;
-        bottom     : 0;
-        left       : 0;
-        width      : 100%;
-        height     : 100%;
-        content    : '';
-        transform  : translateY(50%) skewY(-6deg);
-        background : #e5e5e5;
-    }
-
-    h1 {
-        font-weight : bold;
-    }
-
-    h1, h2 h3, h4, h5, h6, p, a {
-        z-index : 0;
-    }
-
-    p {
-        text-align : justify;
-    }
-}
-
-section#waterfall-images {
-    .gallery-container {
-        display               : grid;
-        grid-auto-rows        : 75px;
-        grid-gap              : 5px;
-        grid-template-columns : repeat(auto-fit, minmax(100px, 1fr));
-    }
-
-    .gallery-item-horizontal {grid-column : span 2;}
-
-    .gallery-item-vertical {grid-row : span 2;}
-
-    .gallery-item-big {grid-column : span 2;grid-row : span 2;}
-}
-
 section#timeline {
+    position : relative;
+    top      : 0;
+
     .timeline {
         position   : relative;
         padding    : 20px 0;
@@ -310,7 +242,7 @@ section#timeline {
         left       : 50%;
         width      : 2px;
         content    : '';
-        background : #dee2e6;
+        background : var(--background-secondary-color);
     }
 
     .timeline-item {
@@ -337,7 +269,7 @@ section#timeline {
         height        : 20px;
         margin-left   : -10px;
         border-radius : 50%;
-        background    : #007bff;
+        background    : var(--background-secondary-color);
     }
 
     .timeline-item .timeline-point-button {
@@ -350,18 +282,18 @@ section#timeline {
         height        : fit-content;
         margin-right  : -75px;
         padding       : 15px;
-        transition    : background-color 200ms ease-in, scale 600ms cubic-bezier(.5, -0.01, .27, 1.29);
+        transition    : all 250ms ease-in;
         transform     : translateX-(50%);
         text-align    : center;
         color         : white;
         border        : none;
         border-radius : 6px;
         outline       : none;
-        background    : #469af4;
+        background    : var(--background-primary-color);
 
         &:hover {
-            background : #007bff;
-            scale      : 1.05;
+            filter : brightness(150%);
+            scale  : 1.05;
         }
     }
 
@@ -371,6 +303,8 @@ section#timeline {
         width      : 50%;
         padding    : 0 20px;
         text-align : right;
+
+        .muted-text { color : inherit; filter : brightness(80%); }
     }
 
     .timeline-item:nth-child(even) .timeline-content {

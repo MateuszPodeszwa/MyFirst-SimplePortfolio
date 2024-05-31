@@ -113,7 +113,7 @@
 			<div class="row align-items-center d-flex justify-content-end">
 				<div class="col-lg-8 order-lg-2">
 					<div class="about-text">
-						<h2 class="display-4 mb-4">About Me</h2>
+						<h2 class="shiftJumpIn-onLoad display-4 mb-4">About Me</h2>
 						<p class="lead shiftJumpIn-onLoad">
 							<about-me-1></about-me-1>
 						</p>
@@ -133,14 +133,14 @@
 
 	<section id="features">
 		<div class="container">
-			<h2 class="display-4 mt-2" style="position: relative; left: -5px; bottom: -25px;">Features</h2>
-			<div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+			<h2 class="shiftJumpIn-onLoad display-4 mt-2" style="position: relative; left: -5px; bottom: -25px;">Features</h2>
+			<div class="grid row g-4 py-5 row-cols-1 row-cols-lg-3">
 				<div class="feature col">
-					<h3 class="fs-2">Services</h3>
-					<p>
+					<h3 class="fs-2 shiftJumpIn-onLoad">Services</h3>
+					<p class="shiftJumpIn-onLoad">
 						<feature-1></feature-1>
 					</p>
-					<a class="icon-link" href="#">
+					<a class="icon-link shiftJumpIn-onLoad" href="#">
 						Call to action
 						<svg class="bi">
 							<use xlink:href="#chevron-right" />
@@ -148,28 +148,28 @@
 					</a>
 				</div>
 				<div class="feature col">
-					<h3 class="fs-2">Products</h3>
-					<p>
+					<h3 class="shiftJumpIn-onLoad fs-2">Products</h3>
+					<p class="shiftJumpIn-onLoad">
 						<feature-2></feature-2>
 					</p>
-					<a class="icon-link" href="#">
-						Call to action
-						<svg class="bi">
-							<use xlink:href="#chevron-right" />
-						</svg>
-					</a>
+					<br><a class="shiftJumpIn-onLoad icon-link" href="#">
+					Call to action
+					<svg class="bi">
+						<use xlink:href="#chevron-right" />
+					</svg>
+				</a>
 				</div>
 				<div class="feature col">
-					<h3 class="fs-2">Courses</h3>
-					<p>
+					<h3 class="shiftJumpIn-onLoad fs-2">Courses</h3>
+					<p class="shiftJumpIn-onLoad">
 						<feature-3></feature-3>
 					</p>
-					<a class="icon-link" href="#">
-						Call to action
-						<svg class="bi">
-							<use xlink:href="#chevron-right" />
-						</svg>
-					</a>
+					<br><a class="shiftJumpIn-onLoad icon-link" href="#">
+					Call to action
+					<svg class="bi">
+						<use xlink:href="#chevron-right" />
+					</svg>
+				</a>
 				</div>
 			</div>
 		</div>
@@ -177,7 +177,7 @@
 
 	<section id="portfolio-grid">
 		<div class="container-fluid p-0">
-			<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4 p-0">
+			<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4 p-0 shiftJumpIn-onLoad">
 				<!-- Column 1 -->
 				<portfolio-image
 						description="This is an example component, you can edit the image, title and description."
@@ -244,7 +244,7 @@
 				<!-- Column 4 -->
 				<portfolio-image
 						description="This is an example component, you can edit the image, title and description."
-						imagesrc="https://picsum.photos/930/10010"
+						imagesrc="https://picsum.photos/930/1010"
 						title="Photography"
 						type="product"
 				></portfolio-image>
@@ -271,6 +271,10 @@
 
 	<section id="pricing-section">
 		<pricing-table></pricing-table>
+		<div>
+			<!-- 			<button>Try me!</button> -->
+			<p>you can choose an option by clicking on the box</p>
+		</div>
 	</section>
 
 </div>
