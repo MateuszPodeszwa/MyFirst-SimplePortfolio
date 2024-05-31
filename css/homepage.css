@@ -8,6 +8,7 @@ img {
           Between HERO and WEB content */ {
     margin-top  : -100px;
     padding-top : 0;
+    color       : var(--text-primary-color);
     @media (width < 921px) {
         margin-top : 0;
     }
@@ -56,6 +57,7 @@ img {
 
 section#features {
     padding       : 10px 20px;
+    color         : var(--text-primary-color);
     border-radius : 6px;
     background    : var(--background-secondary-color);
 }
@@ -80,7 +82,7 @@ section#features {
         transition : all 1s ease;
         text-align : center;
         opacity    : 0;
-        color      : #fff;
+        color      : var(--text-contrast-color) !important;
     }
 
     .position-relative {
@@ -134,4 +136,38 @@ section#features {
         visibility : hidden;
     }
 
+}
+
+section#pricing-section {
+
+    div {
+        display       : flex;
+        width         : 100%;
+        height        : fit-content;
+        padding       : max(20px, min(5%, 1rem)) 40px;
+        place-content : center;
+
+        button {
+            width         : 20rem;
+            height        : 60px;
+            transition    : background-color 0.5s ease-in-out;
+            color         : var(--text-primary-color);
+            border        : none;
+            border-radius : 6px;
+            outline       : none;
+            background    : var(--background-secondary-color);
+
+            &:hover {
+                transition : background-color 0.5s ease-in-out;
+                background : #007bff;
+            }
+        }
+    }
+
+    p {
+        font-weight     : 100;
+        text-align      : center;
+        text-decoration : underline;
+        color           : var(--text-primary-color);
+    }
 }
