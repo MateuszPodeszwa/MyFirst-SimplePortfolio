@@ -55,6 +55,14 @@ class PricingTable
                     border-radius    : 16px;
                     background-color : var(--background-top-navagation);
                     gap              : 24px;
+                    transition: all 200ms ease-in;
+                    
+                    &:hover {
+                        cursor: pointer;
+                        scale: 1.025;
+                        box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.2);
+                        filter: brightness(150%);
+                    }
                 }
                 
                 .pricing-card.premium {
