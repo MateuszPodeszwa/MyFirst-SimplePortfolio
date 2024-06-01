@@ -1,0 +1,18 @@
+{
+  "name": "simple-portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server ./",
+    "dev": "nodemon -e html,css,js,php -w . -x \"http-server ./\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "nodemon": "^3.1.2"
+  }
+}
