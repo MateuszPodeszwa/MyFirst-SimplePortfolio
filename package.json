@@ -6,12 +6,13 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "http-server ./",
-    "dev": "nodemon -e html,css,js,php -w . -x \"http-server ./\""
+    "dev": "browser-sync start --server --files '*.html, css/*.css, js/*.js, components/*.js, *.yaml, *.json'"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "browser-sync": "^3.0.2",
     "http-server": "^14.1.1",
     "nodemon": "^3.1.2"
   }
