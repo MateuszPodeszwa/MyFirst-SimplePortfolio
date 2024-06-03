@@ -27,6 +27,7 @@
 	<script src="components/singleImageService.js" type="module"></script>  <!-- Hover-Image Component -->
 	<script src="components/PricingTable.js" type="module"></script>        <!-- Pricing Table -->
 	<script src="components/Footer.js" type="module"></script>              <!-- The Footer Component -->
+	<script src="components/SkillSection.js" type="module"></script>              <!-- The Skills Component -->
 	<!-- The Footer Component -->
 
 	<!-- Importing Animation on Load -->
@@ -280,33 +281,13 @@
 </section>
 
 <section id="skills">
-
+	<skill-section></skill-section>
 </section>
 
 <section id="portfolio-grid">
 
 </section>
 
-<script>
-	// script.js
-	document.addEventListener("DOMContentLoaded", function () {
-		const resizeGalleryItems = () => {
-			const gallery = document.querySelector('.gallery');
-			const items = document.querySelectorAll('.gallery-item');
-			let columnCount = getComputedStyle(gallery).getPropertyValue('column-count');
-			columnCount = parseInt(columnCount, 10);
-
-			items.forEach(item => {
-				const itemHeight = item.querySelector('img').offsetHeight;
-				item.style.height = `${itemHeight}px`;
-			});
-		};
-
-		window.addEventListener('resize', resizeGalleryItems);
-		resizeGalleryItems();
-	});
-
-</script>
 
 <script>
 	const menu = document.getElementById("menu");
