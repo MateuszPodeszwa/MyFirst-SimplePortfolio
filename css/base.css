@@ -9,8 +9,28 @@
 a {text-decoration : none; color : var(--text-primary-color);}
 
 body {
-    overflow-x : hidden !important;
-    background : var(--background-primary-color);
+    overflow-x         : hidden !important;
+    background         : var(--background-primary-color);
+    -ms-overflow-style : -ms-autohiding-scrollbar; /* Auto-hide scrollbar */
+}
+
+/* Webkit browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+    width  : 0; /* Width of the scrollbar */
+    height : auto; /* Height of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background : rgb(0, 0, 0, 0%); /* Background of the scrollbar track */
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius : 6px; /* Roundness of the scrollbar thumb */
+    background    : var(--background-secondary-color); /* Color of the scrollbar thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background : #303e48; /* Color of the scrollbar thumb on hover */
 }
 
 /* Disable right-click on images */
