@@ -222,12 +222,13 @@ section#testimonials {
 
         div.content {
             @media (width > 768px) {
-                padding-top : 80px;
+                padding-top : 140px;
             }
 
             @media (width < 768px) {
-                padding    : 0 auto;
-                margin-top : -50px;
+                padding       : 0 auto;
+                margin-top    : -50px;
+                border-radius : 16px;
             }
 
             background    : var(--background-primary-color);
@@ -239,18 +240,10 @@ section#testimonials {
             position      : static;
 
             &:after {
-                content          : open-quote;
-                bottom           : +10px;
-                left             : 50%;
-                transform        : translateX(-50%);
-                width            : 80px;
-                height           : 80px;
-                background-color : var(--background-secondary-color);
-                position         : absolute;
-                font-size        : 4.5rem;
-                padding          : 5px;
-                margin           : 20px 0;
-                border-radius    : 50%;
+                content   : open-quote;
+                /* background-color : var(--background-secondary-color); */
+                position  : static;
+                font-size : 4.5rem;
             }
         }
     }
