@@ -9,10 +9,6 @@ class SkillSection
 
         this.shadowRoot.innerHTML = `
             <style>
-                * {
-                color: white;
-                background: transparent;
-                }
                 .marquee {
                   display: flex;
                   block-size: var(--marquee-item-height);
@@ -26,12 +22,13 @@ class SkillSection
                     hsl(0 0% 100% / 1) 80%,
                     hsl(0 0% 100% / 0)
                   );
+                  margin: 40px 20px;
                 }
                 
                 .marquee--8 {
-                  --marquee-item-width: 100px;
-                  --marquee-item-height: 100px;
-                  --marquee-duration: 36s;
+                  --marquee-item-width: 170px;
+                  --marquee-item-height: 70px;
+                  --marquee-duration: 86s;
                   --marquee-items: 8;
                 }
                 
@@ -61,20 +58,35 @@ class SkillSection
                   animation: go linear var(--marquee-duration) var(--marquee-delay, 0s) infinite;
                 }
                 
-                .marquee__item:nth-child(4n) {
-                  border-top-right-radius: 1rem;
+                .marquee__item-reverse {
+                  --marquee-item-offset: max(
+                    calc(var(--marquee-item-width) * var(--marquee-items)),
+                    calc(100% + var(--marquee-item-width))
+                  );
+                  --marquee-delay: calc(var(--marquee-duration) / var(--marquee-items) * (var(--marquee-items) - var(--marquee-item-index)) * -1);
+                  position: absolute;
+                  inset-inline-start: var(--marquee-item-offset);
+                  transform: translateX(+50%);
+                  animation: go-reverse linear var(--marquee-duration) var(--marquee-delay, 0s) infinite !important;
                 }
+                 
+                div.marquee__item {
+                background: var(--background-hero-color);
+                border-radius: 4px !important; 
+                border: 1px solid var(--background-secondary-color);
+                width: 120px;
+                height: 60px;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                justify-content: center;
                 
-                .marquee__item:nth-child(4n + 1) {
-                  border-bottom-right-radius: 1rem;
+                p { 
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    max-width: 20ch; /* Adjust the value as needed */
                 }
-                
-                .marquee__item:nth-child(4n + 2) {
-                  border-bottom-left-radius: 1rem;
-                }
-                
-                .marquee__item:nth-child(4n + 3) {
-                  border-top-left-radius: 1rem;
                 }
                 
                 .marquee--8 .marquee__item:nth-of-type(1) {
@@ -150,32 +162,41 @@ class SkillSection
                     inset-inline-start: calc(var(--marquee-item-width) * -1);
                   }
                 }
+                
+                @keyframes go-reverse {
+                    from {
+                        inset-inline-start: calc(var(--marquee-item-width) * -1);
+                    }
+                    to {
+                        inset-inline-start: var(--marquee-item-offset);
+                    }
+                }
 
             </style>
-            
+            <div class="marquee marquee--8">
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>Some Text</p></div>
+            </div>
             
             <div class="marquee marquee--8">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=HTML" width="100" height="100" alt="HTML">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=CSS" width="100" height="100" alt="CSS">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=JavaScript" width="100" height="100" alt="JavaScript">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=React" width="100" height="100" alt="React">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=Node.js" width="100" height="100" alt="Node.js">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=Python" width="100" height="100" alt="Python">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=Git" width="100" height="100" alt="Git">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=Docker" width="100" height="100" alt="Docker">
-            </div>
-            <div class="marquee marquee--3">
-              <img class="marquee__item" src="https://placehold.co/150x150/282c34/61dafb?font=playfair-display&text=MySQL" width="150" height="150" alt="MySQL">
-              <img class="marquee__item" src="https://placehold.co/150x150/282c34/61dafb?font=playfair-display&text=MongoDB" width="150" height="150" alt="MongoDB">
-              <img class="marquee__item" src="https://placehold.co/150x150/282c34/61dafb?font=playfair-display&text=AWS" width="150" height="150" alt="AWS">
-            </div>
-            <div class="marquee marquee--6">
-              <img class="marquee__item" src="https://placehold.co/100x100/282c34/61dafb?font=playfair-display&text=Linux" width="100" height="100" alt="Linux">
-              <img class="marquee__item" src="https://placehold.co/150x100/282c34/61dafb?font=playfair-display&text=GraphQL" width="150" height="100" alt="GraphQL">
-              <img class="marquee__item" src="https://placehold.co/125x100/282c34/61dafb?font=playfair-display&text=TypeScript" width="125" height="100" alt="TypeScript">
-              <img class="marquee__item" src="https://placehold.co/110x100/282c34/61dafb?font=playfair-display&text=Sass" width="110" height="100" alt="Sass">
-              <img class="marquee__item" src="https://placehold.co/133x100/282c34/61dafb?font=playfair-display&text=Webpack" width="133" height="100" alt="Webpack">
-              <img class="marquee__item" src="https://placehold.co/166x100/282c34/61dafb?font=playfair-display&text=Firebase" width="166" height="100" alt="Firebase">
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item-reverse marquee__item"><p>Some Text</p></div>
             </div>
 
         `;
