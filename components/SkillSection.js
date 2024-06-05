@@ -26,9 +26,9 @@ class SkillSection
                 }
                 
                 .marquee--8 {
-                  --marquee-item-width: 170px;
-                  --marquee-item-height: 70px;
-                  --marquee-duration: 86s;
+                  --marquee-item-width: 270px;
+                  --marquee-item-height: 120px;
+                  --marquee-duration: 196s;
                   --marquee-items: 8;
                 }
                 
@@ -72,10 +72,9 @@ class SkillSection
                  
                 div.marquee__item {
                 background: var(--background-hero-color);
-                border-radius: 4px !important; 
-                border: 1px solid var(--background-secondary-color);
-                width: 120px;
-                height: 60px;
+                border-radius: 6px !important; 
+                width: 160px;
+                height: 120px;
                 text-align: center;
                 display: flex;
                 align-items: center;
@@ -86,7 +85,13 @@ class SkillSection
                     overflow: hidden;
                     text-overflow: ellipsis;
                     max-width: 20ch; /* Adjust the value as needed */
+                    text-transform: uppercase; /* Makes text uppercase */
+                    text-decoration: none; /* No text decoration */
+                    font-weight: lighter; /* Makes text bold */
+                    font-family: 'Times New Roman', serif; /* Sets the font to Times New Roman */
+                    font-size: 1rem; /* Sets the font size to 2rem */
                 }
+               
                 }
                 
                 .marquee--8 .marquee__item:nth-of-type(1) {
@@ -172,18 +177,18 @@ class SkillSection
                     }
                 }
 
-            </style>
+            </style>                                                                    
             <div class="marquee marquee--8">
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
-                <div class="marquee__item"><p>Some Text</p></div>
+                <div class="marquee__item"><p>HTML5</p></div>
+                <div class="marquee__item"><p>CSS3</p></div>
+                <div class="marquee__item"><p>Express</p></div>
+                <div class="marquee__item"><p>Node.js</p></div>
+                <div class="marquee__item"><p>MySQL</p></div>
+                <div class="marquee__item"><p>NoSQL</p></div>
+                <div class="marquee__item"><p>API</p></div>
+                <div class="marquee__item"><p>Git</p></div>
+                <div class="marquee__item"><p>Graphic Design</p></div>  
+                <div class="marquee__item"><p>Photoshop</p></div>  
             </div>
             
             <div class="marquee marquee--8">

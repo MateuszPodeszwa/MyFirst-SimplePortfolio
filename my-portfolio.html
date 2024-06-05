@@ -36,6 +36,11 @@
 	<!-- Importing ContentPARSER, DO NOT DELETE!! -->
 	<script src="js/contentParser.js"></script>
 
+	<!--Imports a model-viewer JavaScript code -->
+	<!--It helps to handle how the 3D Object would be displayed -->
+	<script src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js" type="module"></script>
+	<script nomodule src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"></script>
+
 </head>
 <body id="animation-enabled">
 
@@ -280,9 +285,40 @@
 	</div>
 </section>
 
+<section id="testsection">
+	<div class="container">
+		<div class="image-container">
+			<!-- 3D objsect -->
+			<!-- This inserts the 3D object inside the aside container -->
+			<model-viewer alt="VR Headset"
+			              ar
+			              auto-rotate
+			              camera-controls
+			              ios-src="assets/HTC_Vive_Headset.gltf"
+			              src="assets/HTC_Vive_Headset.gltf">
+			</model-viewer>
+		</div>
+		<div class="text-container">
+			<h1>Most recent project..</h1>
+			<p>
+				Currently, I am working on an exciting project that combines my skills in web development, mobile application development,
+				and computer graphics. The project involves creating an interactive 3D image gallery that can be seamlessly accessed both on
+				the web and on mobile devices. This gallery will showcase various 3D models and animations, allowing users to rotate, zoom,
+				and interact with the images in real-time. The goal is to provide an engaging and immersive experience, leveraging WebGL and
+				mobile-friendly frameworks to ensure smooth performance across different platforms. This project is both easy to start but
+				ambitious in its scope, aiming to push the boundaries of how 3D graphics can enhance user engagement and interaction in
+				digital environments.
+				<br>
+				<br>
+				<a>Check my projects on GitHub >></a>
+			</p>
+		</div>
+	</div>
+</section>
+
 <section id="skills-section">
 	<div>
-		<h1 class="h1">Something About Me</h1>
+		<h1 class="h1">Most Recent Projrct</h1>
 		<p>
 			This is an example text. In this updated code:
 
@@ -323,12 +359,111 @@
 			pseudo-element. The position: absolute; along with top: 0;, left: 0;, right: 0;, and bottom: 0; positions the :after
 			pseudo-element in relation
 		</p>
+
 	</div>
 
 </section>
 
 <section id="portfolio-grid">
 
+	<div class="gridywrap">
+		<div class="gridy-2 gridyhe-1">
+			<div class="gridimg"
+			     style="background-image: url(https://ununsplash.imgix.net/photo-1415302199888-384f752645d0?q=75&fm=jpg&s=823bdcc1b7ad955f5180efd352561016)">
+				&nbsp;
+			</div>
+
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Bruce Wayne</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+
+		<div class="gridy-1 gridyhe-1">
+			<div class="gridimg"
+			     style="background-image: url(https://unsplash.imgix.net/photo-1417722009592-65fa261f5632?q=75&fm=jpg&s=553e7d8a753f4d7b2a4161dcbe9d9801)">
+				&nbsp;
+			</div>
+
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Harvey Dent</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+		<div class="gridy-1 gridyhe-2">
+			<div class="gridimg"
+			     style="background-image: url(https://ununsplash.imgix.net/photo-1416934625760-d56f5e79f6fe?q=75&fm=jpg&s=032ca37757b3dc1851661856b956a24c)">
+				&nbsp;
+			</div>
+
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Clark Kent</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+		<div class="gridy-2 gridyhe-1">
+			<div class="gridimg"
+			     style="background-image: url(https://unsplash.imgix.net/uploads/1412862685615b0212e3d/5fcb0a55?q=75&fm=jpg&s=e003fb9a4e39e3c07e4a94f7e0ef3db8)">
+				&nbsp;
+			</div>
+
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Tony Stark</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+		<div class="gridy-1 gridyhe-1">
+			<div class="gridimg"
+			     style="background-image: url(https://ununsplash.imgix.net/photo-1418227165283-1595d13726cd?q=75&fm=jpg&s=cace1590a29be6d4d6db13c3ebd1ba72)">
+				&nbsp;
+			</div>
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Steve Rogers</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+		<div class="gridy-1 gridyhe-1">
+			<div class="gridimg"
+			     style="background-image: url(https://unsplash.imgix.net/uploads/1411589183965bdf6e141/5f468e98?q=75&fm=jpg&s=007333c388fb36767cbd152600bea6b8)">
+				&nbsp;
+			</div>
+
+			<div class="gridinfo">
+				<h3>Item Title</h3>
+				<div class="gridmeta">
+					<p class="gridwhen"><i class="fa fa-clock-o"></i> 17:22 17th Feb 2015</p>
+					<p class="gridwho"><i class="fa fa-user"></i> Natasha Romanoff</p>
+				</div>
+				<p class="gridexerpt">Lorem ipsum dolor set amet, some dummy content..</p>
+				<a class="grid-btn grid-more" href="#"><span>More</span> <i class="fa fa-plus"></i></a>
+			</div>
+		</div>
+	</div>
 </section>
 
 
