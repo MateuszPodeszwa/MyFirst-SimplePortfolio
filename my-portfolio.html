@@ -292,8 +292,11 @@
 			<!-- This inserts the 3D object inside the aside container -->
 			<model-viewer alt="VR Headset"
 			              ar
+			              ar-scale="fixed"
 			              auto-rotate
 			              camera-controls
+			              camera-orbit="calc(-1.5rad + env(window-scroll-y) * 4rad) calc(0deg + env(window-scroll-y) * 180deg) calc(5m - env(window-scroll-y) * 10m)"
+			              disable-zoom
 			              ios-src="assets/3d_github_logo.glb"
 			              src="assets/3d_github_logo.glb">
 			</model-viewer>
