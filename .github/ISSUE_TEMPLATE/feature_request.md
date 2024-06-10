@@ -1,9 +1,9 @@
 ---
 name: Feature request
 about: Suggest an idea for this project
-title: ''
-labels: ''
-assignees: ''
+title: Feature Request [R/1]
+labels: enhancement
+assignees: MateuszPodeszwa
 
 ---
 
@@ -18,3 +18,9 @@ A clear and concise description of any alternative solutions or features you've 
 
 **Additional context**
 Add any other context or screenshots about the feature request here.
+
+---
+Change the title to 
+1, [R/1] - If the feature is urgent regardless of kind
+2. [R/2] - If the feature is an improvement of the current system
+4. [R/3] - If the feature is a completely new idea
