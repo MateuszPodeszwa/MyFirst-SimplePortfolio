@@ -1,6 +1,0 @@
-I offer a range of subscription services tailored to meet your needs. Whether you're looking
-for ongoing website maintenance, bespoke programming solutions, or graphic design expertise,
-I've got you covered. From crafting custom CSS and HTML layouts to mastering JavaScript
-frameworks like Vue.js, I bring a wealth of experience to every project. Additionally, I
-provide subscription-based support through platforms like Patreon and Fiverr, ensuring
-timely assistance and quality results.
