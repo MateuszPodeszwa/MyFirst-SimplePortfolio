@@ -1,6 +1,7 @@
 <script>
     import {tick} from 'svelte';
-    import Loader from '$lib/components/loader.svelte';
+    import Loader from '$lib/components/Loader.svelte';
+    import NavigationBar from "../lib/components/NavigationBar.svelte";
     import {page} from '$app/stores';
     import {afterNavigate, beforeNavigate} from '$app/navigation';
 
@@ -23,5 +24,6 @@
 </script>
 
 <Loader {loading}/>
+<NavigationBar/>
 
 <slot/>
