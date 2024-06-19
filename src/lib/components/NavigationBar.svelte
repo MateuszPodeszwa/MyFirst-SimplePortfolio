@@ -5,23 +5,28 @@
 
     let email = "xxx@gmail.com";
     let current;
+    let topNavbar, bottomNavbar, navbarLogo;
 
-    let topNavbar;
-    let bottomNavbar;
-    let navbarLogo;
+    // Reactive declaration to set the current page based on the URL path
+    $: {
+        const path = $page.url.pathname;
+        if (path === '/') current = 'homepage';
+        else if (path === '/aboutme') current = 'portfolio';
+        else if (path === '/services') current = 'services';
+        else if (path === '/contact') current = 'contact';
+        else current = ''; // fallback if none match
+    }
 
     const checkScroll = () => {
         if (window.scrollY > 50) {
             topNavbar.style.height = '50px';
-            navbarLogo.classList.remove('pt-3', 'pb-3');
-            navbarLogo.classList.add('pt-2', 'pb-2');
+            navbarLogo.classList.replace('pt-3', 'pt-2');
+            navbarLogo.classList.replace('pb-3', 'pb-2');
         } else {
             topNavbar.style.height = '100px';
-            navbarLogo.classList.add('pt-3', 'pb-3');
-            navbarLogo.classList.remove('pt-2', 'pb-2');
+            navbarLogo.classList.replace('pt-2', 'pt-3');
+            navbarLogo.classList.replace('pb-2', 'pb-3');
         }
-
-        const offsetTopNavbar = topNavbar.offsetTop + topNavbar.offsetHeight;
 
         const hasPassedTopOfViewport = (elementId) => {
             const element = document.getElementById(elementId);
@@ -33,23 +38,8 @@
         };
 
         const hasPassedTop = hasPassedTopOfViewport('remove-topBar');
-        if (hasPassedTop) {
-            topNavbar.style.maxHeight = "0";
-        } else {
-            topNavbar.style.maxHeight = "100px";
-        }
+        topNavbar.style.maxHeight = hasPassedTop ? "0" : "100px";
     };
-
-    $: {
-        page.subscribe(value => {
-            const path = value.url.pathname;
-            if (path === '/') current = 'homepage';
-            else if (path === '/aboutme') current = 'portfolio';
-            else if (path === '/services') current = 'services';
-            else if (path === '/contact') current = 'contact';
-            else current = ''; // fallback if none match
-        });
-    }
 
     onMount(() => {
         topNavbar = document.getElementById('topNavbar');
@@ -179,8 +169,8 @@
                 <div class="navbar-nav">
                     <a class="nav-link {current === 'homepage' ? 'active' : ''}" href="/">Home</a>
                     <a class="nav-link {current === 'portfolio' ? 'active' : ''}" href="/aboutme">Portfolio</a>
-                    <a class="nav-link {current === 'services' ? 'active' : ''}" href="#services">Services</a>
-                    <a class="nav-link {current === 'contact' ? 'active' : ''}" href="#contact">Contact</a>
+                    <a class="nav-link {current === 'services' ? 'active' : ''}" href="/services">Services</a>
+                    <a class="nav-link {current === 'contact' ? 'active' : ''}" href="/contact">Contact</a>
                 </div>
             </div>
         </div>
