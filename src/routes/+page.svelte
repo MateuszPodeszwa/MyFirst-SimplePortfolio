@@ -19,9 +19,6 @@
 </script>
 
 <style>
-    body {
-        background: darkgrey;
-    }
 </style>
 
 <svelte:head>
@@ -47,6 +44,12 @@
     <meta content="{pageData.pageTitle}" name="twitter:title">
     <meta content="{pageData.pageDescription}" name="twitter:description">
     <meta content="https://sveltekit-portfolio.netlify.app/og-image.png" name="twitter:image">
+
+    <style>
+        body {
+            background: inherit;
+        }
+    </style>
 </svelte:head>
 
 <main id="animation_enabled">
