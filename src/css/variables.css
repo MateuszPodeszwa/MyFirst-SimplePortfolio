@@ -6,7 +6,7 @@
  * before other style sheets that use these variables.
  * =========================== */
 
-html /* Light-mode colour scheme */
+:root /* Light-mode colour scheme */
 {
     --background-primary-color: #0f161e; /*Background, Top Navbar*/
     --background-darker-color: #050c14; /*Bottom navbar, Hero Background*/
@@ -27,15 +27,8 @@ html /* Light-mode colour scheme */
 
 }
 
-html#dark-mode /* Dark-mode colour scheme */
+[data-theme="dark"] /* Dark-mode colour scheme */
 {
-    --background-primary-color: yellow;
-    --background-darker-color: yellow;
-    --background-secondary-color: none;
-
-    --text-primary-color: none;
-    --text-secondary-color: none;
-
 }
 
 :root.home-page /* Home-Page Variables */
