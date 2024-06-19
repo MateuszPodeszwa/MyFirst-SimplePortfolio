@@ -4,6 +4,7 @@
     import NavigationBar from "../lib/components/NavigationBar.svelte";
     import {page} from '$app/stores';
     import {afterNavigate, beforeNavigate} from '$app/navigation';
+    import "/src/css/variables.css";
 
     let loading = false;
 
@@ -22,6 +23,14 @@
         loading = false;
     };
 </script>
+
+<svelte:head>
+    <!-- Importing BOOTSTRAP 5 CSS - DO NOT DELETE!! -->
+    <link crossorigin="anonymous"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          rel="stylesheet">
+</svelte:head>
 
 <Loader {loading}/>
 <NavigationBar/>

@@ -1,9 +1,10 @@
 <script>
     import {onMount} from 'svelte';
+    import {page} from '$app/stores';
     import "/src/css/variables.css";
 
     let email = "xxx@gmail.com";
-    let current = 'homepage';
+    let current;
 
     let topNavbar;
     let bottomNavbar;
@@ -20,7 +21,7 @@
             navbarLogo.classList.remove('pt-2', 'pb-2');
         }
 
-        let offsetTopNavbar = topNavbar.offsetTop + topNavbar.offsetHeight;
+        const offsetTopNavbar = topNavbar.offsetTop + topNavbar.offsetHeight;
 
         const hasPassedTopOfViewport = (elementId) => {
             const element = document.getElementById(elementId);
@@ -38,6 +39,17 @@
             topNavbar.style.maxHeight = "100px";
         }
     };
+
+    $: {
+        page.subscribe(value => {
+            const path = value.url.pathname;
+            if (path === '/') current = 'homepage';
+            else if (path === '/aboutme') current = 'portfolio';
+            else if (path === '/services') current = 'services';
+            else if (path === '/contact') current = 'contact';
+            else current = ''; // fallback if none match
+        });
+    }
 
     onMount(() => {
         topNavbar = document.getElementById('topNavbar');
@@ -165,8 +177,8 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <div class="navbar-nav">
-                    <a class="nav-link {current === 'homepage' ? 'active' : ''}" href="home-page.html">Home</a>
-                    <a class="nav-link {current === 'portfolio' ? 'active' : ''}" href="my-portfolio.html">Portfolio</a>
+                    <a class="nav-link {current === 'homepage' ? 'active' : ''}" href="/">Home</a>
+                    <a class="nav-link {current === 'portfolio' ? 'active' : ''}" href="/aboutme">Portfolio</a>
                     <a class="nav-link {current === 'services' ? 'active' : ''}" href="#services">Services</a>
                     <a class="nav-link {current === 'contact' ? 'active' : ''}" href="#contact">Contact</a>
                 </div>
