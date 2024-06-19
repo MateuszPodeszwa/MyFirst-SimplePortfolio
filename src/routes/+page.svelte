@@ -49,5 +49,6 @@
 
 <main id="animation_enabled">
     <p>I am the page</p>
+    <br><span id="remove-topBar"></span>
 </main>
 
