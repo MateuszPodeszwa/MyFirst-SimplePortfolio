@@ -51,11 +51,11 @@
 
 <main id="animation_enabled">
 	<NavigationHero
-			buttonSrc="#"
-			buttonText="Purchase Me!"
-			description="Example text, this is an example text, you can describe here, what are you doing. Example text, this is an example text, you can describe here, what are you doing."
-			subtitle=""
-			title="Mateusz <strong>Podeszwa</strong>"
+			ButtonSrc="#"
+			ButtonText="Purchase Me!"
+			Description="Example text, this is an example text, you can describe here, what are you doing. Example text, this is an example text, you can describe here, what are you doing."
+			Subtitle=""
+			Title="Mateusz <strong>Podeszwa</strong>"
 	>
 	</NavigationHero>
 
