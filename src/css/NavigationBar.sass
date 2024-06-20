@@ -1,0 +1,69 @@
+// This file contains styles for NavigationBar.svelte component
+@use "Variables" as var
+
+.sticky__top
+	position: sticky
+	top: 0
+	z-index: 1020
+
+.top__navbar
+	height: var.$top-navbar-height
+	padding: 0 var.$spacing-navbar-padding
+	transition: height var.$base-animation-duration ease-in-out, max-height var.$base-animation-duration ease-in-out
+	color: var.$color-text-nav-links
+	background-color: var.$color-bg-top-navbar
+
+	.logo
+		max-height: 100%
+		padding: 0
+		opacity: 0.8
+		background-color: inherit
+		mix-blend-mode: difference
+
+	.email
+		font-size: var.$font-paragraph-size
+		color: inherit
+
+		span
+			overflow: hidden
+			max-width: var.$email-text-max-size
+			white-space: nowrap
+			text-overflow: ellipsis
+
+	.email__icon
+		font-size: var.$font-size-email-icon
+
+	& + .bottom-navbar-temp
+		margin-top: 0
+
+.bottom__navbar
+	height: var.$bottom-navbar-height
+	padding: 0
+	color: var.$color-text-nav-links
+	background: var.$color-bg-bottom-navbar
+
+// Media queries
+
+@media (min-width: 992px)
+	.navbar
+		align-items: center
+		height: var.$bottom-navbar-height-colapsed
+
+	.navbar__nav
+		align-items: center
+		margin: 0 var.$spacing-navbar-padding
+
+@media (max-width: 992px)
+	.navbar-nav,
+	.navbar__switcher
+		align-items: flex-start
+		width: 100%
+		margin: 0 var.$spacing-navbar-padding
+		padding: var.$spacing-between-mobile 0
+
+		p, a, button, li, ul
+			padding-bottom: var.$spacing-between-links-mobile
+
+			&:last-child
+				--variable-03123: var.$spacing-between-links-mobile
+				padding-bottom: calc(var(--variable-03123) * 32.5%)
