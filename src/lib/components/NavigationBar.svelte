@@ -80,10 +80,11 @@
 			</button>
 			<div class="collapse navbar-collapse" id="navbarNav">
 				<div class="navbar-nav">
-					<a class="nav-link {current === 'homepage' ? 'active' : ''}" href="/">Home</a>
-					<a class="nav-link {current === 'portfolio' ? 'active' : ''}" href="/aboutme">Portfolio</a>
-					<a class="nav-link {current === 'services' ? 'active' : ''}" href="/services">Services</a>
-					<a class="nav-link {current === 'contact' ? 'active' : ''}" href="/contact">Contact</a>
+
+					<a class="nav-link" class:active={current === 'homepage'} href="/">Home</a>
+					<a class="nav-link" class:active={current === 'portfolio'} href="/aboutme">Portfolio</a>
+					<a class="nav-link" class:active={current === 'services'} chref="/services">Services</a>
+					<a class="nav-link" class:active={current === 'contact'} href="/contact">Contact</a>
 				</div>
 			</div>
 		</div>
