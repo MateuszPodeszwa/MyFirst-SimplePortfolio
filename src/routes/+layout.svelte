@@ -4,7 +4,6 @@
 	import NavigationBar from "$lib/components/NavigationBar.svelte";
 	import {page} from '$app/stores';
 	import {afterNavigate, beforeNavigate} from '$app/navigation';
-	import "/src/css/variables.css";
 
 	let loading = false;
 
