@@ -51,13 +51,28 @@
 
 <main id="animation_enabled">
 	<NavigationHero
-			ButtonSrc="#"
-			ButtonText="Purchase Me!"
+			ButtonData={{
+				ButtonSrc_1: "#",
+				ButtonSrc_2: "#",
+				ButtonText_1: "Purchase Me!",
+				ButtonText_2: "Purchase Me!"
+			}}
 			Description="Example text, this is an example text, you can describe here, what are you doing. Example text, this is an example text, you can describe here, what are you doing."
 			Subtitle=""
 			Title="Mateusz <strong>Podeszwa</strong>"
 	>
 	</NavigationHero>
+	<!-- 	Removes the top navbar -->
+	<span id="remove__top__navbar"></span>
+	<svg preserveAspectRatio="none"
+	     style="margin-top: -5px !important;"
+	     viewBox="0 0 1440 320"
+	     xmlns="http://www.w3.org/2000/svg">
+		<path d="M0,96L80,90.7C160,85,320,75,480,80C640,85,800,107,960,112C1120,117,1280,107,1360,101.3L1440,96L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"
+		      fill="#050c14"
+		      fill-opacity="1">
+		</path>
+	</svg>
 
 
 	<!-- REMOVE THIS	 -->
@@ -65,7 +80,7 @@
 	<br>
 	<br>
 	<br>
-	<span id="remove__top__navbar"></span>
+
 	<br>
 	<br>
 	<br>
