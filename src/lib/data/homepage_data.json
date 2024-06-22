@@ -1,0 +1,14 @@
+{
+	"sections": [
+		"AboutMe"
+	],
+	"AboutMe": {
+		"SectionTitle": "About Me",
+		"SectionContent": "Example text, this is an example text, you can describe here, what are you doing. Example text, this is an example text, you can describe here, what are you doing.",
+		"SectionAlt": "Alt text",
+		"Options": {
+			"Visible": true,
+			"VisibleMobile": true
+		}
+	}
+}
