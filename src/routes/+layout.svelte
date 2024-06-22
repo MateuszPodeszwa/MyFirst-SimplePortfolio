@@ -4,6 +4,7 @@
 	import NavigationBar from "$lib/components/NavigationBar.svelte";
 	import {page} from '$app/stores';
 	import {afterNavigate, beforeNavigate} from '$app/navigation';
+	import Footer from "../lib/components/Footer.svelte";
 
 	let loading = false;
 
@@ -39,4 +40,5 @@
 <Loader {loading} />    <!-- Page Loader -->
 <NavigationBar />       <!-- Navigation Bar -->
 <slot />                <!-- User Content -->
+<Footer />              <!-- Footer -->
 
