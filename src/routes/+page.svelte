@@ -76,6 +76,7 @@
 		      fill-opacity="1">
 		</path>
 	</svg>
+	<main class="d-flex justify-content-center align-items-center flex-column web-content">
 
 
 </main>
