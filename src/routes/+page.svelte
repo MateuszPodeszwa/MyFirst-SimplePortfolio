@@ -42,10 +42,11 @@
 	<meta content="{pageData.pageDescription}" name="twitter:description">
 	<meta content="https://sveltekit-portfolio.netlify.app/og-image.png" name="twitter:image">
 
-	<style>
-		body {
-			background : inherit;
-		}
+	<style lang="sass">
+		@use "../css/Variables.scss" as var
+		body
+			background: var.$background-primary-color
+
 	</style>
 </svelte:head>
 
