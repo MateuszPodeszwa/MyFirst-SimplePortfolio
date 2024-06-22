@@ -1,7 +1,9 @@
 <script>
 	import {page} from '$app/stores';
 	// Import components
-	import NavigationHero from '../lib/components/NavigationHero.svelte';
+	import NavigationHero from '$lib/components/NavigationHero.svelte';
+	import TextImageRight from "$lib/components/TextImageRight.svelte";
+	import ProfilePicture from "$lib/img/profile-picture.jpeg";
 
 	// Subscribe to the page store
 	let currentUrl;
@@ -76,53 +78,5 @@
 	</svg>
 
 
-	<!-- REMOVE THIS	 -->
-	<br>
-	<br>
-	<br>
-	<br>
-
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
-	<br>
 </main>
 
