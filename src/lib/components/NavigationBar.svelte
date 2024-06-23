@@ -16,8 +16,8 @@
 	// Reactive declaration to set the current page based on the URL path
 	$: {
 		const path = $page.url.pathname;
-		if (path === '/') current = 'homepage';
-		else if (path === '/aboutme') current = 'portfolio';
+		if (path === '/') current = 'Home';
+		else if (path === '/aboutme') current = 'About';
 		else if (path === '/services') current = 'services';
 		else if (path === '/contact') current = 'contact';
 		else current = ''; // fallback if none match
