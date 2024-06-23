@@ -6,6 +6,8 @@
 	import "/src/css/NavigationBar.sass";
 	// Import images
 	import NavbarLogo from "$lib/img/brand/upscaler-logotext.light-2x-white.png"
+	// Import JSON Data
+	import navigationData from '$lib/data/navigation_data.json';
 
 	let email = "xxx@gmail.com";
 	let current;
