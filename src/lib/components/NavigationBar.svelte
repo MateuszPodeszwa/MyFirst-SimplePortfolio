@@ -88,6 +88,22 @@
 					<a class="nav-link" class:active={current === 'services'} chref="/services">Services</a>
 					<a class="nav-link" class:active={current === 'contact'} href="/contact">Contact</a>
 				</div>
+					{#each navigationData.navigation as item}
+						{#if item.text && item.link && item.altText}
+							<a aria-description="{item.altText}"
+							   class="nav-link"
+							   class:disabled={!item.isActive}
+							   class:active={current === item.text}
+							   href={item.link}
+							   {...item.nextPage && item.isActive ? {target: "_blank"} : {}}
+							>{item.text}
+								{#if item.nextPage && item.isActive}
+									<sup>></sup>
+								{/if}
+							</a>
+						{/if}
+					{/each}
+				</nav>
 			</div>
 		</div>
 	</nav>
