@@ -83,11 +83,11 @@
 			<div class="collapse navbar-collapse" id="navbarNav">
 				<nav class="navbar-nav">
 
-					<a class="nav-link" class:active={current === 'homepage'} href="/">Home</a>
-					<a class="nav-link" class:active={current === 'portfolio'} href="/aboutme">Portfolio</a>
-					<a class="nav-link" class:active={current === 'services'} chref="/services">Services</a>
-					<a class="nav-link" class:active={current === 'contact'} href="/contact">Contact</a>
-				</div>
+					<!-- <a class="nav-link" class:active={current === 'homepage'} href="/">Home</a> -->
+					<!-- <a class="nav-link" class:active={current === 'portfolio'} href="/aboutme">Portfolio</a> -->
+					<!-- <a class="nav-link" class:active={current === 'services'} chref="/services">Services</a> -->
+					<!-- <a class="nav-link" class:active={current === 'contact'} href="/contact">Contact</a> -->
+
 					{#each navigationData.navigation as item}
 						{#if item.text && item.link && item.altText}
 							<a aria-description="{item.altText}"
