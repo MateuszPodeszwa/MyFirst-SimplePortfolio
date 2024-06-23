@@ -79,7 +79,7 @@
 				<span class="navbar-toggler-icon"></span>
 			</button>
 			<div class="collapse navbar-collapse" id="navbarNav">
-				<div class="navbar-nav">
+				<nav class="navbar-nav">
 
 					<a class="nav-link" class:active={current === 'homepage'} href="/">Home</a>
 					<a class="nav-link" class:active={current === 'portfolio'} href="/aboutme">Portfolio</a>
