@@ -77,6 +77,19 @@
 		</path>
 	</svg>
 	<main class="d-flex justify-content-center align-items-center flex-column web-content">
+		<TextImageRight {ProfilePicture} Title="About Me">
+			<span slot="description">
+				I'm Mateusz Podeszwa, a passionate computer geek based in the UK. I love
+				exploring new technologies and developing software solutions to solve real-world
+				problems. With a background in <b>programming</b> and <b>graphic design</b>, I bring a
+				unique perspective to every project I work on.
+				<strong>YouTube</strong>.
+			</span>
+			<span slot="underline">
+				When I'm not coding, you can find me on my <strong>Patreon</strong> and <strong>Gumroad</strong> as well as on
+			</span>
+		</TextImageRight>
+	</main>
 
 
 </main>
