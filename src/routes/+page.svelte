@@ -5,6 +5,10 @@
 	import TextImageRight from "$lib/components/TextImageRight.svelte";
 	import ProfilePicture from "$lib/img/profile-picture.jpeg";
 
+	// Import data
+	import HomepageData from '$lib/data/homepage_data.json';
+	import FeaturesOverview from "$lib/components/FeaturesOverview.svelte";
+
 	// Subscribe to the page store
 	let currentUrl;
 	$: {
@@ -18,6 +22,46 @@
 		pageDescription: "SvelteKit + Bootstrap 5 - Simple Portfolio Template",
 		pageKeywords: "SvelteKit, Portfolio, Template",
 		pageTitle: "SP | Home",
+	};
+
+	// Loops trough jason file and gets section title, assigns it to the variable
+	function getSections( section, property ) {
+		// Iterate through main sections
+		for (let i = 0; i < HomepageData.sections.length; i++) {
+			if (section === HomepageData.sections[i].ID) {
+				// Return the whole section if no specific property is requested
+				if (property === undefined) {
+					return HomepageData.sections[i];
+				}
+
+				// Check visibility before returning property
+				if (HomepageData.sections[i].Options.Visible) {
+					return HomepageData.sections[i][property];
+				} else {
+					return 'Content Unavailable';
+				}
+			}
+
+			// Check for nested sections if present
+			if (HomepageData.sections[i].Sections) {
+				for (let j = 0; j < HomepageData.sections[i].Sections.length; j++) {
+					if (section === HomepageData.sections[i].Sections[j].ID) {
+						if (property === undefined) {
+							return HomepageData.sections[i].Sections[j];
+						}
+
+						if (HomepageData.sections[i].Sections[j].Options.Visible) {
+							return HomepageData.sections[i].Sections[j][property];
+						} else {
+							return 'Content Unavailable';
+						}
+					}
+				}
+			}
+		}
+
+		// Return undefined if section or property not found
+		return undefined;
 	}
 
 </script>
@@ -77,18 +121,18 @@
 		</path>
 	</svg>
 	<main class="d-flex justify-content-center align-items-center flex-column web-content">
-		<TextImageRight {ProfilePicture} Title="About Me">
+		<TextImageRight {ProfilePicture} Title={getSections("aboutme", "SectionTitle")}>
 			<span slot="description">
-				I'm Mateusz Podeszwa, a passionate computer geek based in the UK. I love
-				exploring new technologies and developing software solutions to solve real-world
-				problems. With a background in <b>programming</b> and <b>graphic design</b>, I bring a
-				unique perspective to every project I work on.
-				<strong>YouTube</strong>.
+				{@html getSections("aboutme", "SectionContent")}
 			</span>
 			<span slot="underline">
 				When I'm not coding, you can find me on my <strong>Patreon</strong> and <strong>Gumroad</strong> as well as on
 			</span>
 		</TextImageRight>
+		<FeaturesOverview>
+			This is an example data
+		</FeaturesOverview>
+
 	</main>
 
 
