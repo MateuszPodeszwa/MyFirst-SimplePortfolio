@@ -4,10 +4,9 @@
 	import NavigationHero from '$lib/components/NavigationHero.svelte';
 	import TextImageRight from "$lib/components/TextImageRight.svelte";
 	import ProfilePicture from "$lib/img/profile-picture.jpeg";
-
-	// Import data
-	import HomepageData from '$lib/data/homepage_data.json';
 	import FeaturesOverview from "$lib/components/FeaturesOverview.svelte";
+	import {getSections} from "$lib/utils/utils.js";
+
 
 	// Subscribe to the page store
 	let currentUrl;
@@ -17,52 +16,12 @@
 		});
 	}
 
-	let pageData = {
+	export let pageData = {
 		pageAuthor: "Mateusz Podeszwa",
 		pageDescription: "SvelteKit + Bootstrap 5 - Simple Portfolio Template",
 		pageKeywords: "SvelteKit, Portfolio, Template",
 		pageTitle: "SP | Home",
 	};
-
-	// Loops trough jason file and gets section title, assigns it to the variable
-	function getSections( section, property ) {
-		// Iterate through main sections
-		for (let i = 0; i < HomepageData.sections.length; i++) {
-			if (section === HomepageData.sections[i].ID) {
-				// Return the whole section if no specific property is requested
-				if (property === undefined) {
-					return HomepageData.sections[i];
-				}
-
-				// Check visibility before returning property
-				if (HomepageData.sections[i].Options.Visible) {
-					return HomepageData.sections[i][property];
-				} else {
-					return 'Content Unavailable';
-				}
-			}
-
-			// Check for nested sections if present
-			if (HomepageData.sections[i].Sections) {
-				for (let j = 0; j < HomepageData.sections[i].Sections.length; j++) {
-					if (section === HomepageData.sections[i].Sections[j].ID) {
-						if (property === undefined) {
-							return HomepageData.sections[i].Sections[j];
-						}
-
-						if (HomepageData.sections[i].Sections[j].Options.Visible) {
-							return HomepageData.sections[i].Sections[j][property];
-						} else {
-							return 'Content Unavailable';
-						}
-					}
-				}
-			}
-		}
-
-		// Return undefined if section or property not found
-		return undefined;
-	}
 
 </script>
 
