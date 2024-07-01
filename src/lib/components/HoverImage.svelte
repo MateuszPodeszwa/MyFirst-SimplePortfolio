@@ -1,7 +1,7 @@
 <script>
     export let title = "Empty Element";
     export let description;
-    export let image;
+    export let image = "https://placehold.co/600x1200";
     export let type;
 
     let theType;
