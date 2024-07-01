@@ -5,6 +5,7 @@
 	import {page} from '$app/stores';
 	import {afterNavigate, beforeNavigate} from '$app/navigation';
 	import Footer from "../lib/components/Footer.svelte";
+	import '../global.css'
 
 	let loading = false;
 
