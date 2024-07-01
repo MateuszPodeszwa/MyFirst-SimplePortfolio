@@ -6,7 +6,15 @@ body {
     min-height : 100vh;
 }
 
-html, body, #svelte {
-    height : 100%;
+body main {
+    width  : min(95vw, 1200px);
+    margin : 0 auto;
+
+    section {
+        margin  : 0 auto clamp(120px, 15vh, 200px) auto;
+        width   : 100%;
+        padding : 0 20px !important;
+
+    }
 }
   
