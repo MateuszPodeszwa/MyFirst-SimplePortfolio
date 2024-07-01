@@ -76,6 +76,12 @@ export function socialMediaLooper(names) {
 
 // console.log(socialMediaLooper([ 'youtube' ]));
 
+/**
+ * Shuffles the elements in the input array randomly.
+ *
+ * @param {array} array - The array to be shuffled.
+ * @return {array} - The shuffled array.
+ */
 export function shuffleArray(array) {
     for ( let i = array.length - 1 ; i > 0 ; i-- ) {
         // Generate random index
