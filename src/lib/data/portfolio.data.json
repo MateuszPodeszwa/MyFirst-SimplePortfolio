@@ -4,7 +4,7 @@
     "Description": "This section contains graphical designs.",
     "Content": [
       {
-        "Title": "Title",
+        "Title": "Title 1",
         "Description": "Description",
         "Type": "Product",
         "Categories": [
@@ -18,7 +18,7 @@
           "Photoshop",
           "Mockup"
         ],
-        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Image": "https://www.marktechpost.com/wp-content/uploads/2023/07/virtual-reality-technology-generative-ai.jpg",
         "Link": "https://sveltekit-portfolio.netlify.app/",
         "ImageAlt": "Alt text"
       },
@@ -37,7 +37,7 @@
           "Photoshop",
           "Design"
         ],
-        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Image": "https://preview.redd.it/a-tiger-in-a-lab-coat-with-a-1980s-miami-vibe-turning-a-v0-3cekygmtjaw81.jpg?auto=webp&s=eeb20a0bcfcce9064042901452a52d1ff3c151bd",
         "Link": "https://sveltekit-portfolio.netlify.app/",
         "ImageAlt": "Alt text"
       }
@@ -48,7 +48,7 @@
     "Description": "This section contains web development projects.",
     "Content": [
       {
-        "Title": "Title",
+        "Title": "Title 3",
         "Description": "Description",
         "Type": "Product",
         "Categories": [
@@ -61,12 +61,12 @@
           "HTML",
           "Svelte"
         ],
-        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Image": "https://i.pcmag.com/imagery/articles/02Zp1XONQG6bTUrwdX2ZPYM-1.fit_lim.v1701970843.jpg",
         "Link": "https://sveltekit-portfolio.netlify.app/",
         "ImageAlt": "Alt text"
       },
       {
-        "Title": "Title 2",
+        "Title": "Title 4",
         "Description": "Description 2",
         "Type": "Service",
         "Categories": [
@@ -77,7 +77,7 @@
         "Tags": [
           "Cheap"
         ],
-        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Image": "https://aigeneratorkit.com/wp-content/uploads/2023/08/64ef4dcde320a.png",
         "Link": "https://sveltekit-portfolio.netlify.app/",
         "ImageAlt": "Alt text"
       }
