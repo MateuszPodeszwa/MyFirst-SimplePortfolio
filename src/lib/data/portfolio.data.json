@@ -1,0 +1,86 @@
+{
+  "graphicDesigns": {
+    "Title": "Graphic Design",
+    "Description": "This section contains graphical designs.",
+    "Content": [
+      {
+        "Title": "Title",
+        "Description": "Description",
+        "Type": "Product",
+        "Categories": [
+          "Raster Graphics",
+          "Less than 5£",
+          "Instruction Included"
+        ],
+        "Tags": [
+          "Graphic Design",
+          "Adobe",
+          "Photoshop",
+          "Mockup"
+        ],
+        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 2",
+        "Description": "Description 2",
+        "Type": "Service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Logo Design"
+        ],
+        "Tags": [
+          "Cheap",
+          "Adobe",
+          "Photoshop",
+          "Design"
+        ],
+        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      }
+    ]
+  },
+  "webDevelopment": {
+    "Title": "Web Development",
+    "Description": "This section contains web development projects.",
+    "Content": [
+      {
+        "Title": "Title",
+        "Description": "Description",
+        "Type": "Product",
+        "Categories": [
+          "CSS Only",
+          "Less than 5£",
+          "Documentation Included"
+        ],
+        "Tags": [
+          "CSS",
+          "HTML",
+          "Svelte"
+        ],
+        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 2",
+        "Description": "Description 2",
+        "Type": "Service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Website Design"
+        ],
+        "Tags": [
+          "Cheap"
+        ],
+        "Image": "https://sveltekit-portfolio.netlify.app/img/testimage.jpeg",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      }
+    ]
+  }
+}
