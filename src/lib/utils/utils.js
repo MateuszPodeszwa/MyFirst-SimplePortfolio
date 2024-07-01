@@ -1,5 +1,6 @@
 // src/lib/utils.js
-import HomepageData from '$lib/data/homepage_data.json';
+import HomepageData from '$lib/data/homepage.data.json';
+import SocialMediaLst from '$lib/data/socialmedia.data.json';
 
 export function myFunction() {
     // Your function logic here
@@ -15,7 +16,7 @@ export function myFunction() {
  *     provided and visible. If the section or property is not found, returns 'Content Unavailable'. If neither the section nor property is
  *     found, returns undefined.
  */
-export function getSections( section, property ) {
+export function getSections(section, property) {
     // Iterate through main sections
     for (let i = 0; i < HomepageData.sections.length; i++) {
         if (section === HomepageData.sections[i].ID) {
@@ -53,3 +54,24 @@ export function getSections( section, property ) {
     // Return undefined if section or property not found
     return undefined;
 }
+
+/**
+ * Iterates through the social media data and returns the selected social media objects.
+ *
+ * @param {string[]} names - The array of social media names to search for.
+ * @returns {object} - The selected social media object if found.
+ */
+export function socialMediaLooper(names) {
+    // Iterate through the input names
+    for (let inputIteration = 0; inputIteration < names.length; inputIteration++) {
+        // Iterate through the social media data
+        for (let socialMediaIteration = 0; socialMediaIteration < SocialMediaLst.socialmedia.length; socialMediaIteration++) {
+            // Check if the ID matches the input name
+            if (SocialMediaLst.socialmedia[socialMediaIteration].ID === names[inputIteration]) {
+                return SocialMediaLst.socialmedia[socialMediaIteration];
+            }
+        }
+    }
+}
+
+// console.log(socialMediaLooper([ 'youtube' ]));
