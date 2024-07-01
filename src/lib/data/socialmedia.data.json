@@ -1,0 +1,44 @@
+{
+  "socialmedia": [
+    {
+      "ID": "github",
+      "Title": "GitHub",
+      "Link": "https://github.com/mateuszpodeszwa"
+    },
+    {
+      "ID": "twitter",
+      "Title": "Twitter",
+      "Link": "https://twitter.com/mateuszpodeszwa"
+    },
+    {
+      "ID": "linkedin",
+      "Title": "LinkedIn",
+      "Link": "https://www.linkedin.com/in/mateuszpodeszwa"
+    },
+    {
+      "ID": "instagram",
+      "Title": "Instagram",
+      "Link": "https://www.instagram.com/mateuszpodeszwa"
+    },
+    {
+      "ID": "youtube",
+      "Title": "YouTube",
+      "Link": "https://www.youtube.com/mandleaf"
+    },
+    {
+      "ID": "twitch",
+      "Title": "Twitch",
+      "Link": "https://twitch.tv/mateuszpodeszwa"
+    },
+    {
+      "ID": "steam",
+      "Title": "Steam",
+      "Link": "https://steamcommunity.com/id/mateuszpodeszwa"
+    },
+    {
+      "ID": "gumroad",
+      "Title": "Gumroad",
+      "Link": "https://steamcommunity.com/id/mateuszpodeszwa"
+    }
+  ]
+}
