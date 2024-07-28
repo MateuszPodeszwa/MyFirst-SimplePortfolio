@@ -13,38 +13,29 @@
 </script>
 
 <svelte:head>
-	<title>{pageTitle}</title>
-	<meta name="description" content="About Me This is where the description goes for SEO" />
+    <title>{pageTitle}</title>
+    <meta name="description" content="About Me This is where the description goes for SEO"/>
     <style lang="css">
         body {
-            background: darkgray;
+            background : darkgray;
         }
-        h1 { background: white; }
+
+        h1 { background : white; }
     </style>
 </svelte:head>
 
 <main>
     <h1>Welcome to SvelteKit</h1>
-    <p>This page is {pageTitle}</p>
-    <p>The current counter: {counter}</p>
-    <p>Page is being rendered {isSSR ? 'server-side' : 'client-side'}</p>
-
-    <!-- Lambda expression to increment counter += 1 (by 1 /each click) -->
-    <button on:click={() => counter++}>add counter</button>
-
-    <!-- If user pressed more than 5 notify user -->
-    {#if !boolean}
-        <!-- For convenience display 'zero' text if variable is null -->
-        <h2>The counter value is {counter === null ? 'zero' : counter} it is far from the limit!</h2>
-    {:else}
-        <h2>Hi!Ho! Calm down! the counter is way above the limit!</h2>
+    {#if currentUser}
+        <p>{currentUser.displayName}</p>
     {/if}
 </main>
 
 <style lang="sass">
     main
-      background: gray
+        background: gray
+
     h1
-      background: wheat
+        background: wheat
 
 </style>
