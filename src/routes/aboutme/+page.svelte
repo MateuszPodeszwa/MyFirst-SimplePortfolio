@@ -1,15 +1,26 @@
 <script>
-    import { page } from '$app/stores'
+    import { authStore } from "../../store/store.js";
+    import { getAuth, onAuthStateChanged } from "firebase/auth";
+    import { goto } from "$app/navigation";
+    import { browser } from "$app/environment";
 
-    const isSSR = $page.server
-    let pageTitle = 'About Me' // Create the page title: although it can be changed inside <title> tag
-    let counter = null // Initialize counter variable
-    
-    // Create a new reactive declaration with ternary operation statement, if counter > 5 then true
-    $: boolean = counter > 5
-    $: if (counter > 7) {
-        counter = null;
-    }
+    let currentUser;
+    authStore.subscribe((value) => {
+        currentUser = value.user
+    })
+
+    onAuthStateChanged(getAuth(), async (user) => {
+        if ( user === null ) {
+            if ( browser )
+                await goto('/')
+        }
+        if ( !user ) {
+            if ( browser )
+                await goto('/')
+        }
+    })
+
+    let pageTitle = 'SP | About Me' // Create the page title: although it can be changed inside <title> tag
 </script>
 
 <svelte:head>
