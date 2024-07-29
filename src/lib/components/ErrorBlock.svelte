@@ -1,5 +1,5 @@
 <script>
-    export let message;
+    export let message, closeLink = '';
     let reportIssueSrc = 'https://github.com/MateuszPodeszwa/Simple-Portfolio/issues/new?assignees=MateuszPodeszwa&labels=bug&projects=&template=bug_report.md&title=Fix+Request+%5B' + message + '%5D';
 </script>
 <style>
@@ -39,6 +39,17 @@
     .alert-footer button {
         width : 100%;
     }
+
+    @media (max-width : 768px) {
+        .flex {
+            flex-direction : column;
+        }
+
+        .alert-footer {
+            width   : 100% !important;
+            display : block !important;
+        }
+    }
 </style>
 {#if message}
     <div class="alert alert-danger alert-dismissible fade show" role="alert" aria-description={message}
@@ -53,10 +64,12 @@
                     <button type="button" class="btn btn-danger mb-2">Report Issue</button>
                 </a>
                 <div class="flex w-100 gap-1">
-                    <button type="button" class="btn btn-outline-secondary w-50" data-bs-dismiss="alert"
-                            aria-label="Close">Close this message
-                    </button>
-                    <button type="button" class="btn btn-outline-secondary w-50">See documentation
+                    <a href={closeLink}>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="alert"
+                                aria-label="Close">Close this message
+                        </button>
+                    </a>
+                    <button type="button" class="btn btn-outline-secondary">See documentation
                     </button>
                 </div>
 
