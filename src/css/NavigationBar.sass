@@ -46,6 +46,26 @@
         margin: 0 var.$spacing-navbar-padding
         overflow-x: auto
 
+.login-details
+    align-items: flex-end
+
+.dropdown button
+    background: var.$background-top-navigation
+    border: none
+
+    &:hover
+        background: lighten(var.$background-top-navigation, 5%)
+
+    &:active
+        background: lighten(var.$background-top-navigation, 5%)
+
+    &:focus
+        background: var.$background-top-navigation !important
+
+.dropdown img
+    background: var.$background-hero-image
+
+
 // Media queries
 
 @media (min-width: 992px)
