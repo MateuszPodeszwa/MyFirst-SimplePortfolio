@@ -9,6 +9,19 @@
     import HoverImage from "../lib/components/HoverImage.svelte";
     import ErrorBlock from "../lib/components/ErrorBlock.svelte";
     import PortfolioGrid from "../lib/components/PortfolioGrid.svelte";
+    import PricingTable from "../lib/components/PricingTable.svelte";
+    import Loader from "../lib/components/Loader.svelte";
+    import DataLoader from "../lib/components/DataLoader.svelte";
+    import { getStorage, ref, getDownloadURL, list } from "firebase/storage";
+    import { onDestroy, onMount } from "svelte";
+    import { storage } from "$lib/firebase.js";
+    import Lazy from 'svelte-lazy';
+    import { authStore, currentUserStore } from "../store/store.js";
+
+    export let data;
+
+    let imageUrls = data.images.imageUrls;
+    let errorMessage = data.images.errorMessage;
 
 
     // Subscribe to the page store
