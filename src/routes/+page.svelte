@@ -57,6 +57,18 @@
 
     </style>
 </svelte:head>
+<pre class="bg-white p-4">{JSON.stringify(currentUser, null, 4)}
+    Current Google: {currentUser?.displayName},
+    Current Auth: {
+        $currentUserStore?.user?.firstName +
+        " " +
+        $currentUserStore?.user?.middleName +
+        " " +
+        $currentUserStore?.user?.lastName
+    }
+
+    {JSON.stringify($currentUserStore, null, 4)}
+</pre>
 
 <NavigationHero
         ButtonData={{
