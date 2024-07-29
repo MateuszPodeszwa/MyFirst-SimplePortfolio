@@ -91,3 +91,25 @@ export function shuffleArray(array) {
     }
     return array;
 }
+
+export function removeQuotesFromObject(obj) {
+    const result = {};
+
+    for ( const key in obj ) {
+        if ( obj.hasOwnProperty(key) ) {
+            const value = obj[ key ];
+
+            // Check if the value is a string
+            if ( typeof value === 'string' ) {
+                // Remove all double quotes from the string
+                result[ key ] = value.replace(/"/g, '');
+            } else {
+                // If the value is not a string, keep it as is
+                result[ key ] = value;
+            }
+        }
+    }
+
+    return result;
+}
+
