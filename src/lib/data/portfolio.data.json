@@ -6,7 +6,7 @@
       {
         "Title": "Title 1",
         "Description": "Description",
-        "BadgeType": "product",
+        "BadgeType": "service",
         "Categories": [
           "Raster Graphics",
           "Less than 5£",
@@ -50,7 +50,7 @@
       {
         "Title": "Title 3",
         "Description": "Description",
-        "BadgeType": "product",
+        "BadgeType": "subscription",
         "Categories": [
           "CSS Only",
           "Less than 5£",
@@ -77,7 +77,71 @@
         "Tags": [
           "Cheap"
         ],
+        "Image": "https://neural.love/cdn/thumbnails/1ee07a12-4438-6070-b788-9d74fee5cb0a/f0df1729-671b-5d09-8de3-38be4220d779.webp?Expires=1735689599&Signature=tCrM0tqoyOks1b8VPnk7sMT5IbBxiP1mWkH2GzYqzUq8Uy4e2A9rSm8WXNB84kL61kehQN4BkpRNMysFACbNaXGTLCW-Bc3FUO026xaPUHYiSvHrk8jmhvdp1Ug5H7VRez0EJy1PswpS-65UzNFKU3BdB1h-9~RDleWzSsLtm25SJ8x5iy6K4hawxUyaHEdFfD4~IYqhdVuziTkT3qbMBxKC1eIiCOfQuhg9eg-nrmOeUNFBgXdEgCnYxP7-Ysg1FjNM1~QOhjxYU-kr1-6v0sbJaoT-xBRlPl0OOPGvQOT4EA-XrlQ7g2fJKOJ1weP9yPP0aPwHx346gdlIvfesbA__&Key-Pair-Id=K2RFTOXRBNSROX",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 4",
+        "Description": "Description 2",
+        "BadgeType": "service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Website Design"
+        ],
+        "Tags": [
+          "Cheap"
+        ],
+        "Image": "https://buchananpr.com/wp-content/uploads/photos/posts/ai-trex-biolab-orignal.png",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 4",
+        "Description": "Description 2",
+        "BadgeType": "service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Website Design"
+        ],
+        "Tags": [
+          "Cheap"
+        ],
         "Image": "https://aigeneratorkit.com/wp-content/uploads/2023/08/64ef4dcde320a.png",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 4",
+        "Description": "Description 2",
+        "BadgeType": "service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Website Design"
+        ],
+        "Tags": [
+          "Cheap"
+        ],
+        "Image": "https://opendream.ai/assets/img/page/homepage-anime-2.png?v=4.2.7",
+        "Link": "https://sveltekit-portfolio.netlify.app/",
+        "ImageAlt": "Alt text"
+      },
+      {
+        "Title": "Title 4",
+        "Description": "Description 2",
+        "BadgeType": "service",
+        "Categories": [
+          "Design",
+          "Less than 15£",
+          "Website Design"
+        ],
+        "Tags": [
+          "Cheap"
+        ],
+        "Image": "https://imgv3.fotor.com/images/share/wonderland-girl-generated-by-Fotor-ai-art-generator.jpg",
         "Link": "https://sveltekit-portfolio.netlify.app/",
         "ImageAlt": "Alt text"
       }
