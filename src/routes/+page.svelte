@@ -25,12 +25,24 @@
 
 
     // Subscribe to the page store
-    let currentUrl;
-    $: {
-        page.subscribe(p => {
-            currentUrl = p.url;
-        });
-    }
+    let currentUrl, currentUser, currentUser2;
+    const unsubscribePage = page.subscribe(p => {
+        currentUrl = p.url;
+    });
+    const unsubscribeAuthStore = authStore.subscribe(value => {
+        currentUser = value.user
+    })
+    const unsubscribeCurrentUserStore = currentUserStore.subscribe(value => {
+        currentUser2 = value.user
+    })
+
+
+    onDestroy(() => {
+        unsubscribePage();
+        unsubscribeAuthStore();
+        unsubscribeCurrentUserStore();
+    })
+
 
     export let pageData = {
         pageAuthor: "Mateusz Podeszwa",
@@ -38,7 +50,6 @@
         pageKeywords: "SvelteKit, Portfolio, Template",
         pageTitle: "SP | Home",
     };
-
 </script>
 
 <style>
