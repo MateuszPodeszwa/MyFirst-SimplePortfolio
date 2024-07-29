@@ -89,9 +89,15 @@
                         Content={getSections("aboutme", "SectionContent")}
         >
             When I'm not coding, you can find me on my <strong>{socialMediaLooper(['github']).Title}</strong> and
-            <strong><a href={socialMediaLooper(['gumroad']).Link}>{socialMediaLooper(['gumroad']).Title}</a></strong> as
-            well as on
-            <strong><a href={socialMediaLooper(['youtube']).Link}>{socialMediaLooper(['youtube']).Title}</a></strong>
+            <strong>
+                <a href={socialMediaLooper(['gumroad']).Link}>
+                    {socialMediaLooper(['gumroad']).Title}
+                </a>
+            </strong>
+            as well as on
+            <strong>
+                <a href={socialMediaLooper(['youtube']).Link}>{socialMediaLooper(['youtube']).Title}</a>
+            </strong>
         </TextImageRight>
 
         <FeaturesOverview dataobject={getSections("features")}/>
