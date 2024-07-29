@@ -96,7 +96,7 @@
 
         <FeaturesOverview dataobject={getSections("features")}/>
 
-        <PortfolioGrid></PortfolioGrid>
+        <PortfolioGrid {...imageUrls}></PortfolioGrid>
 
         {#if data.loading}
             <div class="d-flex flex-column align-items-center justify-content-center my-5 w-100 bg-dark rounded-4 p-5 text-light">
