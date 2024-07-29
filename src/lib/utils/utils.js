@@ -18,31 +18,31 @@ export function myFunction() {
  */
 export function getSections(section, property) {
     // Iterate through main sections
-    for (let i = 0; i < HomepageData.sections.length; i++) {
-        if (section === HomepageData.sections[i].ID) {
+    for ( let i = 0 ; i < HomepageData.sections.length ; i++ ) {
+        if ( section === HomepageData.sections[ i ].ID ) {
             // Return the whole section if no specific property is requested
-            if (property === undefined) {
-                return HomepageData.sections[i];
+            if ( property === undefined ) {
+                return HomepageData.sections[ i ];
             }
 
             // Check visibility before returning property
-            if (HomepageData.sections[i].Options.Visible) {
-                return HomepageData.sections[i][property];
+            if ( HomepageData.sections[ i ].Options.Visible ) {
+                return HomepageData.sections[ i ][ property ];
             } else {
                 return 'Content Unavailable';
             }
         }
 
         // Check for nested sections if present
-        if (HomepageData.sections[i].Sections) {
-            for (let j = 0; j < HomepageData.sections[i].Sections.length; j++) {
-                if (section === HomepageData.sections[i].Sections[j].ID) {
-                    if (property === undefined) {
-                        return HomepageData.sections[i].Sections[j];
+        if ( HomepageData.sections[ i ].Sections ) {
+            for ( let j = 0 ; j < HomepageData.sections[ i ].Sections.length ; j++ ) {
+                if ( section === HomepageData.sections[ i ].Sections[ j ].ID ) {
+                    if ( property === undefined ) {
+                        return HomepageData.sections[ i ].Sections[ j ];
                     }
 
-                    if (HomepageData.sections[i].Sections[j].Options.Visible) {
-                        return HomepageData.sections[i].Sections[j][property];
+                    if ( HomepageData.sections[ i ].Sections[ j ].Options.Visible ) {
+                        return HomepageData.sections[ i ].Sections[ j ][ property ];
                     } else {
                         return 'Content Unavailable';
                     }
@@ -63,12 +63,12 @@ export function getSections(section, property) {
  */
 export function socialMediaLooper(names) {
     // Iterate through the input names
-    for (let inputIteration = 0; inputIteration < names.length; inputIteration++) {
+    for ( let inputIteration = 0 ; inputIteration < names.length ; inputIteration++ ) {
         // Iterate through the social media data
-        for (let socialMediaIteration = 0; socialMediaIteration < SocialMediaLst.socialmedia.length; socialMediaIteration++) {
+        for ( let socialMediaIteration = 0 ; socialMediaIteration < SocialMediaLst.socialmedia.length ; socialMediaIteration++ ) {
             // Check if the ID matches the input name
-            if (SocialMediaLst.socialmedia[socialMediaIteration].ID === names[inputIteration]) {
-                return SocialMediaLst.socialmedia[socialMediaIteration];
+            if ( SocialMediaLst.socialmedia[ socialMediaIteration ].ID === names[ inputIteration ] ) {
+                return SocialMediaLst.socialmedia[ socialMediaIteration ];
             }
         }
     }
