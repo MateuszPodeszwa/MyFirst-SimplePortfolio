@@ -114,6 +114,19 @@
             <ErrorBlock message={errorMessage}/>
         {:else}
 
+            <div class="image-gallery">
+                {#each imageUrls as url}
+                    <Lazy height={0} offset={0} keep="true" placeholder="Loading...">
+                        <div class="image-item">
+                            <img src={url} alt="Firebase Storage Image"/>
+                        </div>
+                    </Lazy>
+                {/each}
+            </div>
+
+        {/if}
+
+    </main>
 
 </main>
 
