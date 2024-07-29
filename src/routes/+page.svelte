@@ -98,7 +98,21 @@
 
         <PortfolioGrid></PortfolioGrid>
 
-    </main>
+        {#if data.loading}
+            <div class="d-flex flex-column align-items-center justify-content-center my-5 w-100 bg-dark rounded-4 p-5 text-light">
+                <p class="text-light fw-bold text-uppercase mb-5">The Pricing Table is still loading</p>
+                <DataLoader></DataLoader>
+            </div>
+
+        {:else}
+            <br>
+            <PricingTable pricingTable={data.pricingTable}></PricingTable>
+            <br>
+        {/if}
+
+        {#if errorMessage}
+            <ErrorBlock message={errorMessage}/>
+        {:else}
 
 
 </main>
