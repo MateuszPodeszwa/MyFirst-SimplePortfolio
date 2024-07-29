@@ -18,7 +18,7 @@
     $: {
         // _names and names must match perfectly, names is used in the switch statement, and _names is used in the for loop
         let names = [title, description, image, type]; // if you want to add more properties, add them here
-        let _names = { title, description, image, type }; // and here
+        let _names = { ...names }; // exact copy of names but as object
         let values = names.map((name) => name);
 
         values.forEach((value, index) => {
