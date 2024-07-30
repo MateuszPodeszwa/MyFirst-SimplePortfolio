@@ -47,9 +47,7 @@
                     store.user = user;
                     return store;
                 });
-                // Call the newUserUpdate function to update the user data in the database.
                 newUserUpdate(user);
-
             } else {
                 // If the user is not signed in, update the authStore to set the user property to null.
                 authStore.update((store) => {
@@ -79,10 +77,10 @@
     </script>
 </svelte:head>
 
-<Loader {loading}/>    <!-- Page Loader -->
-<NavigationBar data={data}/>       <!-- Navigation Bar -->
-<slot/>                <!-- User Content -->
-<Footer/>              <!-- Footer -->
+<Loader {loading}/>                 <!-- Page Loader -->
+<NavigationBar data={data}/>        <!-- Navigation Bar -->
+<slot/>                             <!-- User Content -->
+<Footer/>                           <!-- Footer -->
 
 
 
