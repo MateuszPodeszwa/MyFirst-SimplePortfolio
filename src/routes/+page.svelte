@@ -32,15 +32,16 @@
     const unsubscribeAuthStore = authStore.subscribe(value => {
         currentUser = value.user
     })
-    const unsubscribeCurrentUserStore = currentUserStore.subscribe(value => {
-        currentUser2 = value.user
+
+
+    onMount(() => {
+        currentUser2 = $currentUserStore
     })
 
 
     onDestroy(() => {
         unsubscribePage();
         unsubscribeAuthStore();
-        unsubscribeCurrentUserStore();
     })
 
 
@@ -81,18 +82,18 @@
 
     </style>
 </svelte:head>
-<pre class="bg-white p-4">{JSON.stringify(currentUser, null, 4)}
+<!--<pre class="bg-white p-4">
     Current Google: {currentUser?.displayName},
     Current Auth: {
-        $currentUserStore?.user?.firstName +
-        " " +
-        $currentUserStore?.user?.middleName +
-        " " +
-        $currentUserStore?.user?.lastName
-    }
+    $currentUserStore?.user?.firstName +
+    " " +
+    $currentUserStore?.user?.middleName +
+    " " +
+    $currentUserStore?.user?.lastName
+}
 
     {JSON.stringify($currentUserStore, null, 4)}
-</pre>
+</pre>-->
 
 <NavigationHero
         ButtonData={{
