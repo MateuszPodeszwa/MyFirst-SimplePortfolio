@@ -1,0 +1,15 @@
+{
+  "buttonData": [
+    {
+      "href": "#",
+      "label": "About Me"
+    },
+    {
+      "href": "#",
+      "label": "Purchase Me"
+    }
+  ],
+  "Description": "Example text, this is an example text, you can describe here, what are you doing. Example text, this is an example text, you can describe here, what are you doing.",
+  "Subtitle": "",
+  "Title": "Mateusz <strong>Podeszwa</strong>"
+}
