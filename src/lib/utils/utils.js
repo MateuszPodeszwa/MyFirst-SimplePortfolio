@@ -1,52 +1,63 @@
 // src/lib/utils.js
 import SocialMediaLst from '$lib/data/socialmedia.data.json';
+import { checkIfJSONExists } from "./isJSONexisting.js";
 
 /**
  * Retrieves a section or a specific property from a section in the HomepageData object.
  *
+ * @param data
  * @param {string} section - The ID of the section to retrieve.
  * @param {string} [property] - The property to retrieve from the section. If not provided, the entire section is returned.
  * @return {object|string|undefined} - The section object if the section is found and visible, or the specific property from the section if
  *     provided and visible. If the section or property is not found, returns 'Content Unavailable'. If neither the section nor property is
  *     found, returns undefined.
  */
-export function getSections(section, property) {
-    // Iterate through main sections
-    for ( let i = 0 ; i < HomepageData.sections.length ; i++ ) {
-        if ( section === HomepageData.sections[ i ].ID ) {
-            // Return the whole section if no specific property is requested
-            if ( property === undefined ) {
-                return HomepageData.sections[ i ];
-            }
+export function getSections(data, section, property) {
+    const HomepageData = checkIfJSONExists(data);
 
-            // Check visibility before returning property
-            if ( HomepageData.sections[ i ].Options.Visible ) {
-                return HomepageData.sections[ i ][ property ];
-            } else {
-                return 'Content Unavailable';
-            }
+    if ( HomepageData.error ) {
+        return {
+            error: HomepageData.error,
+            message: HomepageData.message
         }
+    } else {
 
-        // Check for nested sections if present
-        if ( HomepageData.sections[ i ].Sections ) {
-            for ( let j = 0 ; j < HomepageData.sections[ i ].Sections.length ; j++ ) {
-                if ( section === HomepageData.sections[ i ].Sections[ j ].ID ) {
-                    if ( property === undefined ) {
-                        return HomepageData.sections[ i ].Sections[ j ];
-                    }
+        // Iterate through main sections
+        for ( let i = 0 ; i < HomepageData.sections.length ; i++ ) {
+            if ( section === HomepageData.sections[ i ].ID ) {
+                // Return the whole section if no specific property is requested
+                if ( property === undefined ) {
+                    return HomepageData.sections[ i ];
+                }
 
-                    if ( HomepageData.sections[ i ].Sections[ j ].Options.Visible ) {
-                        return HomepageData.sections[ i ].Sections[ j ][ property ];
-                    } else {
-                        return 'Content Unavailable';
+                // Check visibility before returning property
+                if ( HomepageData.sections[ i ].Options.Visible ) {
+                    return HomepageData.sections[ i ][ property ];
+                } else {
+                    return 'Content Unavailable';
+                }
+            }
+
+            // Check for nested sections if present
+            if ( HomepageData.sections[ i ].Sections ) {
+                for ( let j = 0 ; j < HomepageData.sections[ i ].Sections.length ; j++ ) {
+                    if ( section === HomepageData.sections[ i ].Sections[ j ].ID ) {
+                        if ( property === undefined ) {
+                            return HomepageData.sections[ i ].Sections[ j ];
+                        }
+
+                        if ( HomepageData.sections[ i ].Sections[ j ].Options.Visible ) {
+                            return HomepageData.sections[ i ].Sections[ j ][ property ];
+                        } else {
+                            return 'Content Unavailable';
+                        }
                     }
                 }
             }
         }
+        // Return undefined if section or property not found
+        return undefined;
     }
-
-    // Return undefined if section or property not found
-    return undefined;
 }
 
 /**
