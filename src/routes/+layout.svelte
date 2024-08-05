@@ -36,6 +36,11 @@
         loading = false;
     };
 
+    $: {
+        let xx = data.user
+        console.log(xx)
+    }
+
     // When the component is first rendered (mounted), set up a Firebase authentication state observer.
     // The observer will check if the user is logged in or not and update the authStore accordingly.
     onMount(() => {
@@ -57,12 +62,6 @@
             }
         });
     });
-
-    // data = {
-    //     ...data,
-    //     ...currentUser
-    // }
-    console.log(JSON.stringify(data, null, 2));
 </script>
 
 <svelte:head>
@@ -80,7 +79,7 @@
 <Loader {loading}/>                 <!-- Page Loader -->
 <NavigationBar data={data}/>        <!-- Navigation Bar -->
 <slot/>                             <!-- User Content -->
-<Footer/>                           <!-- Footer -->
+<Footer data={data.navigationData}/>                           <!-- Footer -->
 
 
 
