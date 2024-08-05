@@ -1,12 +1,27 @@
 <script>
     import ErrorBlock from "./ErrorBlock.svelte";
 
-    export let ProfilePicture, Title, Content;
+    export let ProfilePicture, Title, Content, SectionData;
 
     let hasError = false;
     let errorMessage = '';
 
     function validateDataObject(obj) {
+        if ( obj.error && obj.message ) {
+            return 'Error: ' + obj.error + ' - ' + obj.message;
+        }
+        if ( !obj.SectionTitle ) {
+            return "SectionTitle is missing.";
+        }
+        if ( !obj.SectionContent ) {
+            return "SectionTitle is missing.";
+        }
+        if ( obj === undefined ) {
+            return "Data object is undefined or null.";
+        }
+        if ( obj === '' ) {
+            return "Data object is empty.";
+        }
         if ( !obj ) {
             return "Data object is undefined or null.";
         }
@@ -15,8 +30,7 @@
 
     $: {
         const validationError =
-            validateDataObject(Title) ||
-            validateDataObject(Content);
+            validateDataObject(SectionData)
         if ( validationError ) {
             hasError = true;
             errorMessage = validationError;
@@ -96,8 +110,9 @@
     <section class="d-flex justify-content-end container">
         <article class="row align-items-center">
             <main class="col-lg-8 order-lg-2 about-text">
-                <h1 class="display-4 mb-4">{@html Title}</h1> <!-- Changed h2 to h1 for better heading structure -->
-                <p>{@html Content}</p>
+                <h1 class="display-4 mb-4">{@html SectionData.SectionTitle}</h1>
+                <!-- Changed h2 to h1 for better heading structure -->
+                <p>{@html SectionData.SectionContent}</p>
                 <p>
                     <slot>No content loaded</slot>
                 </p>
