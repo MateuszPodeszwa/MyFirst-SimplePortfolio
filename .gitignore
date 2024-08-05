@@ -6,6 +6,8 @@ node_moduless
 .vercel
 /.svelte-kit
 /build
+/functions
+.netlify
 
 # OS
 .DS_Store
@@ -20,3 +22,6 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# IDE
+.idea
