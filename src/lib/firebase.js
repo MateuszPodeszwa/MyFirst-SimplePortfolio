@@ -31,3 +31,6 @@ export const db = getFirestore(firebaseApp);
 export const auth = getAuth(firebaseApp);
 export const storage = getStorage(firebaseApp);
 export const googleProvider = new GoogleAuthProvider();
+
+// Forces the user to select an account before logging in
+googleProvider.setCustomParameters({ prompt: "select_account" });
