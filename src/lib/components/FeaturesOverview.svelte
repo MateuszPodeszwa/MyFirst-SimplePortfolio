@@ -1,5 +1,5 @@
 <script>
-    import {getSections} from "../utils/utils.js";
+    import { getSections } from "../utils/utils.js";
     import ErrorBlock from "./ErrorBlock.svelte";
 
     export let dataobject;
@@ -7,19 +7,22 @@
     let errorMessage = '';
 
     function validateDataObject(obj) {
-        if (obj === undefined) {
+        if ( obj.error && obj.message ) {
+            return 'Error: ' + obj.error + ' - ' + obj.message;
+        }
+        if ( obj === undefined ) {
             return "Data object is undefined or null.";
         }
-        if (!obj) {
+        if ( !obj ) {
             return "Data object is empty.";
         }
-        if (typeof obj !== 'object') {
+        if ( typeof obj !== 'object' ) {
             return "Data object is not an object.";
         }
-        if (!obj.SectionTitle) {
+        if ( !obj.SectionTitle ) {
             return "SectionTitle is missing.";
         }
-        if (!Array.isArray(obj.Sections)) {
+        if ( !Array.isArray(obj.Sections) ) {
             return "Sections is not an array.";
         }
         return null;
@@ -27,7 +30,7 @@
 
     $: {
         const validationError = validateDataObject(dataobject);
-        if (validationError) {
+        if ( validationError ) {
             hasError = true;
             errorMessage = validationError;
         } else {
