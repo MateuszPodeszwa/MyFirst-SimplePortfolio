@@ -1,11 +1,5 @@
 // src/lib/utils.js
-import HomepageData from '$lib/data/homepage.data.json';
 import SocialMediaLst from '$lib/data/socialmedia.data.json';
-
-export function myFunction() {
-    // Your function logic here
-    console.log('Function from utils called!');
-}
 
 /**
  * Retrieves a section or a specific property from a section in the HomepageData object.

@@ -8,7 +8,6 @@
     // Import images
     import NavbarLogo from "$lib/img/brand/upscaler-logotext.light-2x-white.png"
     // Import JSON Data
-    import navigationData from '$lib/data/navigation_data.json';
     import GoogleSignin from "./GoogleSignin.svelte";
     import { authStore, currentUserStore } from "../../store/store.js";
     import LogoutButton from "./LogoutButton.svelte";

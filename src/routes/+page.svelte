@@ -1,22 +1,12 @@
 <script>
-    import { page } from '$app/stores';
-    // Import components
+    // Imports Components
     import NavigationHero from '$lib/components/NavigationHero.svelte';
     import TextImageRight from "$lib/components/TextImageRight.svelte";
-    import ProfilePicture from "$lib/img/profile-picture.jpeg";
     import FeaturesOverview from "$lib/components/FeaturesOverview.svelte";
-    import { getSections, socialMediaLooper } from "$lib/utils/utils.js";
-    import HoverImage from "../lib/components/HoverImage.svelte";
-    import ErrorBlock from "../lib/components/ErrorBlock.svelte";
-    import PortfolioGrid from "../lib/components/PortfolioGrid.svelte";
-    import PricingTable from "../lib/components/PricingTable.svelte";
-    import Loader from "../lib/components/Loader.svelte";
-    import DataLoader from "../lib/components/DataLoader.svelte";
-    import { getStorage, ref, getDownloadURL, list } from "firebase/storage";
-    import { onDestroy, onMount } from "svelte";
-    import { storage } from "$lib/firebase.js";
-    import Lazy from 'svelte-lazy';
-    import { authStore, currentUserStore } from "../store/store.js";
+    import ErrorBlock from "$lib/components/ErrorBlock.svelte";
+    import PortfolioGrid from "$lib/components/PortfolioGrid.svelte";
+    import PricingTable from "$lib/components/PricingTable.svelte";
+    import DataLoader from "$lib/components/DataLoader.svelte";
 
     export let data;
 
