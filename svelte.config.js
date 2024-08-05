@@ -11,7 +11,7 @@ const config = {
         adapter: adapter({
             // default options are shown. On some platforms
             // these options are set automatically — see below
-            edge: true,
+            edge: false,
             split: false,
             pages: 'build',
             assets: 'build',
