@@ -52,7 +52,7 @@
     }
 </style>
 {#if message}
-    <div class="alert alert-danger alert-dismissible fade show" role="alert" aria-description={message}
+    <div class="alert alert-danger alert-dismissible fade show" role="alert"
          aria-label="Error during load">
         <div class="flex">
             <main class="alert-body mb-4">
