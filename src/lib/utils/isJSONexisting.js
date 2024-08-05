@@ -16,7 +16,7 @@ export function checkIfJSONExists(data) {
             }
 
             // If data is neither an object nor a string, it's invalid
-
+            return { error: "Invalid JSON", message: "Data is neither an object nor a string." };
         } else {
             return { error: "Object NULL", message: "Data is NULL." }; // No data provided
         }
